@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { API_ENDPOINTS } from '../src/content/apiReference.js';
-import { ATTRIBUTION, SITE_NAME } from '../src/content/site.js';
+import { ATTRIBUTION, DESCRIPTION, SITE_NAME } from '../src/content/site.js';
 
 const CONTENT_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content');
 const IDENTITY = JSON.parse(readFileSync(join(CONTENT_DIR, 'identity.json'), 'utf8'));
@@ -13,7 +13,7 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Free, keyless JSON REST API for annual cargo traffic, turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official MoPSW tables.`,
+    `> ${DESCRIPTION}`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
@@ -59,7 +59,7 @@ export function buildOpenApiSpec(siteUrl) {
           : {}),
         responses: {
           200: { description: 'Successful JSON envelope `{ success: true, data, meta }`' },
-          400: { description: 'Validation error (`INVALID_PARAM` / `INVALID_RANGE`)' },
+          400: { description: 'Missing or invalid parameter' },
           404: { description: 'Resource or enum value not found' },
           429: { description: 'Rate limit exceeded (`RATE_LIMITED`)' },
         },
@@ -71,7 +71,7 @@ export function buildOpenApiSpec(siteUrl) {
     info: {
       title: SITE_NAME,
       version: '1.0.0',
-      description: "Keyless REST API over official Ministry of Ports, Shipping and Waterways (MoPSW) major port tables.",
+      description: DESCRIPTION,
       contact: {
         name: IDENTITY.person.name,
         url: `${siteUrl}/about#contact`,

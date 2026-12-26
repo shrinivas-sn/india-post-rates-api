@@ -6,7 +6,7 @@ export default function GuidesPage() {
     <div className="wrap section">
       <div className="measure">
         <h1>Guides</h1>
-        <p>Short references for interpreting official MoPSW major port data without tripping over lagging tables or legacy names.</p>
+        <p>Short answers about India Post and Speed Post charges, with a request you can run.</p>
       </div>
       <div className="guide-grid">
         {GUIDES.map((g) => (

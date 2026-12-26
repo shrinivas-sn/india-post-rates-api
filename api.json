@@ -1,14 +1,126 @@
 {
   "manifest_version": 1,
-  "slug": "",
-  "name": "",
-  "one_liner": "",
-  "category": null,
-  "repo": null,
-  "source": { "name": null, "url": null, "license": null },
-  "not_provided": [],
-  "stack": null,
-  "deploy": { "portal_url": null, "api_base_url": null, "health_path": null, "warmup_path": null },
-  "routes": [],
-  "submission": { "terms": [], "targets": [] }
+  "slug": "india-post-rates",
+  "name": "India Post Rates API",
+  "one_liner": "Free, keyless REST API for India Post and Speed Post parcel and document rates, read from Gazette notifications.",
+  "category": "Transportation",
+  "repo": "https://github.com/shrinivas-sn/india-post-rates-api",
+  "source": {
+    "name": "The Gazette of India, Department of Posts notifications; All India Pincode Directory on data.gov.in",
+    "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+    "license": "Gazette text: free to reproduce under section 52(1)(q)(i) of the Copyright Act, 1957. PIN code directory: Government Open Data License - India (GODL), https://www.data.gov.in/Godl."
+  },
+  "not_provided": [
+    "An official list of India Post zones and metro cities: across states, PIN code requests return both possible prices",
+    "A definition of Local: same-state PIN code requests return Within State and Local",
+    "Pricing from PIN codes for services priced by kilometre bands",
+    "A volumetric weight formula",
+    "GST amounts",
+    "Fees for registration, one-time password delivery, insurance, cash on delivery and other add-ons, and bulk discounts",
+    "International, letter and other mail services",
+    "Delivery time estimates, booking and tracking",
+    "Changes made by any notification other than S.O. 4241(E), S.O. 4053(E) and S.O. 4375(E)"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": "https://india-post-rates-api.vercel.app",
+    "api_base_url": "https://india-post-rates-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    {
+      "path": "/",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/docs",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/playground",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/guides",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/status",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/about",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/v1/services",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/v1/rates?service=speed-post-parcel-retail",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/v1/calculate?service=speed-post-parcel-retail&weight_g=750&distance=other_states",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/v1/calculate?service=speed-post-parcel-retail&weight_g=750&from_pin=560001&to_pin=110001",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/v1/notifications",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/v1/meta",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/health",
+      "base": "api",
+      "kind": "api"
+    }
+  ],
+  "submission": {
+    "terms": [
+      "India Post",
+      "speed post",
+      "postage",
+      "parcel rates"
+    ],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India Post Rates",
+          "url": "https://india-post-rates-api.vercel.app/docs",
+          "description": "India Post and Speed Post parcel and document charges from the Gazette",
+          "category": "Transportation",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
+  }
 }

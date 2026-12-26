@@ -1,30 +1,30 @@
 import { GUIDES } from './guidesData.js';
-import { SITE_NAME } from './site.js';
+import { DESCRIPTION, SITE_NAME } from './site.js';
 
 const PAGES = {
   '/': {
-    title: `${SITE_NAME} — Keyless Indian Port Data`,
-    description: "Free, keyless REST API for cargo traffic, turnaround time, pre-berthing detention, and workforce across India's 12 major ports.",
+    title: `${SITE_NAME}: Parcel and Speed Post Charges as JSON`,
+    description: DESCRIPTION,
   },
   '/docs': {
     title: `API Docs | ${SITE_NAME}`,
-    description: 'Endpoint reference, query parameters, error codes, response envelope, and live curl examples for India Post Rates API.',
+    description: 'Endpoints, parameters, distance classes, error codes and curl examples for India Post and Speed Post rates.',
   },
   '/playground': {
-    title: `API Playground | ${SITE_NAME}`,
-    description: 'Try live GET requests against India Post Rates API for traffic, rankings, turnaround time, and employment.',
+    title: `Postage Calculator and Playground | ${SITE_NAME}`,
+    description: 'Work out an India Post or Speed Post charge by weight and distance or PIN codes, and see the JSON the API returns.',
   },
   '/guides': {
     title: `Guides | ${SITE_NAME}`,
-    description: 'Practical guides for ranking India major ports, querying legacy aliases, and interpreting turnaround and detention metrics.',
+    description: 'Speed Post charges by weight, pricing from PIN code to PIN code, and how parcel services differ.',
   },
   '/status': {
-    title: `Status & Coverage | ${SITE_NAME}`,
-    description: 'Per-port dataset coverage, data.gov.in resource UUIDs, update dates, and reconciliation caveats for all 12 major ports.',
+    title: `Sources and Coverage | ${SITE_NAME}`,
+    description: 'The Gazette notifications behind each rate table, their dates, and what this API does not provide.',
   },
   '/about': {
     title: `About & Contact | ${SITE_NAME}`,
-    description: 'Why India Post Rates API exists, its official MoPSW source licence, maintainer details, and contact options.',
+    description: 'Why India Post Rates API exists, where the rates come from, who built it, and how to report a problem.',
   },
   '/404': {
     title: `Page Not Found | ${SITE_NAME}`,
@@ -37,18 +37,7 @@ export function metaForPath(route) {
   if (route.startsWith('/guides/')) {
     const id = route.slice('/guides/'.length);
     const guide = GUIDES.find((g) => g.id === id);
-    if (guide) {
-      const shortTitles = {
-        'india-major-ports-rankings-2024-25': 'Rank India Major Ports (FY 2024-25) | Major Ports API',
-        'compare-overseas-coastal-cargo': 'Overseas vs Coastal Cargo (1950-2025) | Major Ports API',
-        'turnaround-and-pre-berthing-metrics': 'Port Turnaround & Detention Metrics | Major Ports API',
-      };
-      return {
-        title: shortTitles[id] || `${guide.title.slice(0, 42)} | Major Ports API`,
-        description: guide.summary,
-        guide,
-      };
-    }
+    if (guide) return { title: guide.pageTitle, description: guide.summary, guide };
   }
   return PAGES['/404'];
 }

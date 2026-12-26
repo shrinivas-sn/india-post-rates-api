@@ -11,3 +11,8 @@ Next: API (`backend/src/service.js`, `app.js`).
 Done: `backend/src/service.js`, `app.js`, `backend/test/api.test.js`; `/v1` header rule removed from `vercel.json` so errors are not cached.
 `npm test` -> pass 18, fail 0.
 Next: portal, guides, `about.json`, `api.json`.
+
+## 3. Portal, guides, manifest (26/12/2026)
+Done: pages, 3 guides, `about.json`, `api.json`, README, favicon, og-image. All guide, docs and manifest examples returned 200 on port 4101.
+`node pipeline/manifest/manifest.js validate` -> valid; `verify` -> exit 0.
+Next: remaining checks, then prove 3 records.

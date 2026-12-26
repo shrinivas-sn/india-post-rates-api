@@ -1,22 +1,21 @@
-/* India Post Rates API — Nautical Chart & Harbor Ledger aesthetic.
-   Distinct palette: sea-salt slate canvas, deep naval ink, nautical teal, brass buoy amber. */
+/* India Post Rates API: post-office ledger. Paper, ink and pillar-box red; serif headings. */
 :root {
-  --sea: #f2f5f7;
-  --chart: #fafcfd;
-  --channel: #e3ebf0;
-  --navy: #0e2233;
-  --navy-soft: #1b364d;
-  --muted: #445868;
-  --rule: #c2d0da;
-  --rule-strong: #637b8c;
-  --teal: #0c5f73;
-  --teal-hover: #084756;
-  --buoy: #8f530e;
-  --buoy-bg: #fdf5e8;
+  --sea: #f4efe4;
+  --chart: #fffdf8;
+  --channel: #ece4d3;
+  --navy: #221c17;
+  --navy-soft: #3b322a;
+  --muted: #5a5046;
+  --rule: #d3c7ae;
+  --rule-strong: #857660;
+  --teal: #9b1b1e;
+  --teal-hover: #6f1012;
+  --buoy: #7a4b06;
+  --buoy-bg: #fbf0d4;
   --danger: #9b1c1c;
-  --focus: #0c5f73;
+  --focus: #9b1b1e;
 
-  --display: 'Archivo', system-ui, -apple-system, sans-serif;
+  --display: Georgia, 'Times New Roman', serif;
   --sans: 'Source Sans 3', system-ui, -apple-system, sans-serif;
   --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
 
@@ -100,9 +99,9 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
 
 /* Header */
 .site-header {
-  background: var(--navy);
-  color: #f2f5f7;
-  border-bottom: 3px solid var(--teal);
+  background: var(--teal);
+  color: #fff;
+  border-bottom: 4px double #f2c14e;
 }
 .site-header__row {
   display: flex;
@@ -121,12 +120,12 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
   text-decoration: none;
   font: 700 1.08rem/1 var(--display);
 }
-.brand:hover { color: #d5f0f4; }
+.brand:hover { color: #ffe4df; }
 .brand-dot {
   width: 0.6rem;
   height: 0.6rem;
   border-radius: 2px;
-  background: #4cc4d4;
+  background: #f2c14e;
 }
 .site-nav {
   display: flex;
@@ -141,13 +140,13 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
   align-items: center;
   min-height: 44px;
   padding-inline: 0.2rem;
-  color: #dbe6ee;
+  color: #fbeae7;
   text-decoration: none;
   font-size: 0.95rem;
   border-bottom: 3px solid transparent;
 }
-.site-nav a:hover { color: #fff; border-bottom-color: #4cc4d4; }
-.site-nav a.active { color: #fff; font-weight: 600; border-bottom-color: #4cc4d4; }
+.site-nav a:hover { color: #fff; border-bottom-color: #f2c14e; }
+.site-nav a.active { color: #fff; font-weight: 600; border-bottom-color: #f2c14e; }
 
 /* Footer — strictly compact per portal-chrome */
 .site-footer {
@@ -175,7 +174,7 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
 .section + .section { border-top: 1px solid var(--rule); }
 
 .hero {
-  background: linear-gradient(180deg, var(--chart) 0%, var(--sea) 100%);
+  background: var(--chart);
   border-bottom: 1px solid var(--rule);
   padding-block: 2rem 2.2rem;
 }
@@ -225,21 +224,6 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
 .button--secondary:hover { background: var(--channel); color: var(--navy); border-color: var(--navy); }
 
 /* Summary strip */
-.kpi-strip {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
-  gap: 0.75rem;
-  margin: 0;
-}
-.kpi-card {
-  background: var(--chart);
-  border: 1px solid var(--rule);
-  border-top: 3px solid var(--teal);
-  padding: 0.85rem 0.95rem;
-}
-.kpi-card dt { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
-.kpi-card dd { margin: 0.2rem 0 0; font: 700 1.45rem/1.15 var(--mono); color: var(--navy); font-variant-numeric: tabular-nums; }
-.kpi-card--buoy { border-top-color: var(--buoy); }
 
 /* Tables */
 .table-scroll {
@@ -269,17 +253,6 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
 .num { text-align: right !important; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 /* Bar comparison in hero ranking */
-.rank-bar-track {
-  width: 100%;
-  min-width: 4.5rem;
-  height: 0.5rem;
-  background: var(--channel);
-  border-radius: 2px;
-  overflow: hidden;
-  margin-top: 0.25rem;
-}
-.rank-bar-fill { height: 100%; background: var(--teal); }
-.rank-bar-fill--west { background: var(--buoy); }
 
 /* Badges */
 .badge {
@@ -290,7 +263,7 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
   border-radius: 3px;
   font: 600 0.78rem/1.2 var(--mono);
 }
-.badge--ok { background: #e1f2f5; color: var(--teal); }
+.badge--ok { background: #f6e3df; color: var(--teal); }
 .badge--warn { background: var(--buoy-bg); color: var(--buoy); }
 .badge--muted { background: var(--channel); color: var(--muted); }
 
@@ -411,3 +384,8 @@ code.unit-code { white-space: nowrap; overflow-wrap: normal; }
 .plain li { margin-bottom: 0.35rem; }
 .about-updated { margin-top: 1.25rem; padding-top: 0.8rem; border-top: 1px solid var(--rule); font-size: 0.875rem; }
 .about-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 0.85rem; }
+
+/* Tariff tables */
+.table-scroll { overflow-x: auto; margin: 0.9rem 0 1.4rem; }
+.data-table caption { text-align: left; font: 700 1rem/1.4 var(--display); padding-bottom: 0.4rem; }
+.data-table tbody th { font-weight: 600; text-align: left; white-space: nowrap; }

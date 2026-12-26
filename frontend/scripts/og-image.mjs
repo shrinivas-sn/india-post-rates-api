@@ -24,22 +24,22 @@ const html = `<!doctype html>
         margin: 0;
         width: 1200px;
         height: 630px;
-        background: #0e2233;
-        color: #f2f5f7;
-        font-family: system-ui, -apple-system, sans-serif;
+        background: #f4efe4;
+        color: #221c17;
+        font-family: Georgia, serif, system-ui, -apple-system, sans-serif;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
         padding: 58px 66px;
         box-sizing: border-box;
-        border-top: 10px solid #0c5f73;
+        border-top: 24px solid #9b1b1e;
       }
       .tag {
         display: inline-block;
         padding: 8px 16px;
         border-radius: 4px;
-        background: #0c5f73;
-        color: #f2f5f7;
+        background: #9b1b1e;
+        color: #fff;
         font-family: ui-monospace, monospace;
         font-size: 21px;
         font-weight: 700;
@@ -52,7 +52,7 @@ const html = `<!doctype html>
       }
       p {
         font-size: 28px;
-        color: #c2d0da;
+        color: #4d443b;
         margin: 0;
         max-width: 960px;
         line-height: 1.35;
@@ -70,25 +70,20 @@ const html = `<!doctype html>
         justify-content: space-between;
         font-family: ui-monospace, monospace;
         font-size: 21px;
-        color: #9eb4c4;
-        border-top: 1px solid #264158;
+        color: #4d443b;
+        border-top: 2px solid #9b1b1e;
         padding-top: 22px;
       }
     </style>
   </head>
   <body>
     <div>
-      <span class="tag">KEYLESS REST API · CORS * · GODL</span>
+      <span class="tag">FREE REST API · NO KEY</span>
       <h1>India Post Rates API</h1>
-      <p>Annual cargo traffic, turnaround time, pre-berthing detention &amp; workforce across all 12 Indian major ports (1950–2025).</p>
-      <div class="stats">
-        <div class="stat"><strong>12</strong><span>Major Ports</span></div>
-        <div class="stat"><strong>729</strong><span>Port-Year Rows</span></div>
-        <div class="stat"><strong>150.41</strong><span>MMT Paradip '24-25</span></div>
-      </div>
+      <p>India Post and Speed Post parcel and document charges, read from Gazette notifications.</p>
     </div>
     <div class="footer">
-      <span>GET /v1/ports · /v1/traffic · /v1/ranking</span>
+      <span>GET /v1/calculate · /v1/rates · /v1/services</span>
       <span>india-post-rates-api.vercel.app</span>
     </div>
   </body>

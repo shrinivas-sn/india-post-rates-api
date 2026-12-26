@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India Post Rates API exists: parcel and document tariffs from the Gazette as JSON, who built it, and how to report issues.",
+  "problem": "India Post tariffs are printed as tables inside Gazette notification PDFs. The department's own rates API needs a business account and a whitelisted IP address, so a small shop or a side project cannot call it.",
+  "whyBuilt": "I built this API so the Gazette tariffs can be read and calculated with one request and no account. Where the Gazette does not settle the distance class, the answer says so.",
+  "audiences": [
+    "Developers of online shop checkout and order tools",
+    "Small sellers who post orders by India Post",
+    "Students building logistics projects"
+  ],
+  "howMade": "The tariff tables were transcribed from S.O. 4241(E), S.O. 4053(E) and S.O. 4375(E) and checked against the PDF text. PIN code states come from the All India Pincode Directory on data.gov.in.",
+  "updated": "2026-12-26"
+}

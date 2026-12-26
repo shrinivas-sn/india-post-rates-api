@@ -4,57 +4,47 @@ import CustomSelect from '../components/CustomSelect';
 import JsonViewer from '../components/JsonViewer';
 import snapshot from '../generated/snapshot.json';
 
-const PRESETS = [
-  ['Ranking 2024-25', '/v1/ranking?year=2024-25'],
-  ['Paradip 2020-25', '/v1/traffic?port=paradip&from=2020&to=2025'],
-  ['Kandla alias', '/v1/traffic?port=kandla&from=2022&to=2025'],
-  ['Latest all ports', '/v1/traffic/latest'],
-  ['Turnaround Kolkata', '/v1/turnaround?port=kolkata&from=2015'],
-  ['Pre-berthing all', '/v1/pre-berthing?port=all-ports'],
-  ['Employment 2020', '/v1/employment?year=2020'],
-];
-
-const PORT_OPTIONS = [
-  { value: '', label: 'All ports' },
-  ...snapshot.ports.map((p) => ({ value: p.slug, label: `${p.short_name} (${p.coast})` })),
-];
+const SERVICE_OPTIONS = snapshot.services.map((s) => ({ value: s.id, label: s.name }));
 
 export default function PlaygroundPage({ origin }) {
-  const [endpoint, setEndpoint] = useState('/v1/ranking');
-  const [port, setPort] = useState('paradip');
-  const [year, setYear] = useState('2024-25');
-  const [fromYear, setFromYear] = useState('2020');
-  const [toYear, setToYear] = useState('2025');
+  const [serviceId, setServiceId] = useState('speed-post-parcel-retail');
+  const [weight, setWeight] = useState('750');
+  const [mode, setMode] = useState('distance');
+  const [distance, setDistance] = useState('other_states');
+  const [fromPin, setFromPin] = useState('560001');
+  const [toPin, setToPin] = useState('110001');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [response, setResponse] = useState(null);
-  const [lastPath, setLastPath] = useState('/v1/ranking?year=2024-25');
+  const [lastPath, setLastPath] = useState(
+    '/v1/calculate?service=speed-post-parcel-retail&weight_g=750&distance=other_states',
+  );
+
+  const service = snapshot.services.find((s) => s.id === serviceId);
+  const chosen = service.distances.some((d) => d.id === distance) ? distance : service.distances[0].id;
 
   function buildPath() {
-    const params = new URLSearchParams();
-    if (endpoint === '/v1/ranking') {
-      if (year) params.set('year', year);
-    } else if (endpoint === '/v1/traffic' || endpoint === '/v1/turnaround' || endpoint === '/v1/pre-berthing') {
-      if (port) params.set('port', port);
-      if (fromYear) params.set('from', fromYear);
-      if (toYear) params.set('to', toYear);
-    } else if (endpoint === '/v1/employment') {
-      if (port) params.set('port', port);
-      if (year) params.set('year', year.slice(0, 4));
+    const params = new URLSearchParams({ service: serviceId, weight_g: weight });
+    if (mode === 'distance') {
+      params.set('distance', chosen);
+    } else {
+      params.set('from_pin', fromPin);
+      params.set('to_pin', toPin);
     }
-    const qs = params.toString();
-    return qs ? `${endpoint}?${qs}` : endpoint;
+    return `/v1/calculate?${params.toString()}`;
   }
 
-  async function runQuery(path) {
+  async function onSubmit(event) {
+    event.preventDefault();
+    const path = buildPath();
     setLoading(true);
     setError(null);
     setLastPath(path);
     try {
       const res = await fetch(path, { headers: { Accept: 'application/json' } });
-      const data = await res.json();
-      setResponse(data);
-      if (!res.ok) setError(`HTTP ${res.status}: ${data?.error?.message || 'Request failed'}`);
+      const body = await res.json();
+      setResponse(body);
+      if (!res.ok) setError(`HTTP ${res.status}: ${body?.error?.message || 'Request failed'}`);
     } catch (err) {
       setError(`Network error: ${err.message}`);
       setResponse(null);
@@ -63,86 +53,68 @@ export default function PlaygroundPage({ origin }) {
     }
   }
 
-  const currentPath = buildPath();
-
   return (
     <div className="wrap section">
       <div className="measure">
-        <h1>API playground</h1>
-        <p>Run real GET requests against this deployment and inspect the JSON envelope returned by the backend.</p>
+        <h1>Postage calculator</h1>
+        <p>Each answer comes from the live API. The request and the JSON are shown below the form.</p>
       </div>
 
-      <div className="preset-list" aria-label="Quick presets">
-        {PRESETS.map(([label, path]) => (
-          <button
-            key={path}
-            type="button"
-            className="button button--secondary"
-            onClick={() => runQuery(path)}
-            disabled={loading}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
-
-      <form
-        className="form-grid"
-        onSubmit={(e) => {
-          e.preventDefault();
-          runQuery(currentPath);
-        }}
-      >
+      <form className="form-grid" onSubmit={onSubmit}>
+        <CustomSelect id="pg-service" label="Service" value={serviceId} onChange={setServiceId} options={SERVICE_OPTIONS} />
+        <label className="field" htmlFor="pg-weight">
+          <span>Weight in grams</span>
+          <input id="pg-weight" inputMode="numeric" value={weight} onChange={(e) => setWeight(e.target.value)} />
+        </label>
         <CustomSelect
-          id="pg-endpoint"
-          label="Endpoint"
-          value={endpoint}
-          onChange={setEndpoint}
+          id="pg-mode"
+          label="Price by"
+          value={mode}
+          onChange={setMode}
           options={[
-            { value: '/v1/ranking', label: '/v1/ranking' },
-            { value: '/v1/traffic', label: '/v1/traffic' },
-            { value: '/v1/traffic/latest', label: '/v1/traffic/latest' },
-            { value: '/v1/ports', label: '/v1/ports' },
-            { value: '/v1/turnaround', label: '/v1/turnaround' },
-            { value: '/v1/pre-berthing', label: '/v1/pre-berthing' },
-            { value: '/v1/employment', label: '/v1/employment' },
-            { value: '/v1/meta', label: '/v1/meta' },
+            { value: 'distance', label: 'Distance class' },
+            { value: 'pins', label: 'PIN codes' },
           ]}
         />
-
-        {(endpoint === '/v1/traffic' || endpoint === '/v1/turnaround' || endpoint === '/v1/pre-berthing' || endpoint === '/v1/employment') && (
-          <CustomSelect id="pg-port" label="Port" value={port} onChange={setPort} options={PORT_OPTIONS} />
-        )}
-
-        {(endpoint === '/v1/ranking' || endpoint === '/v1/employment') && (
-          <label className="field" htmlFor="pg-year">
-            <span>Year</span>
-            <input id="pg-year" value={year} onChange={(e) => setYear(e.target.value)} placeholder="2024-25" />
-          </label>
-        )}
-
-        {(endpoint === '/v1/traffic' || endpoint === '/v1/turnaround' || endpoint === '/v1/pre-berthing') && (
+        {mode === 'distance' ? (
+          <CustomSelect
+            id="pg-distance"
+            label="Distance class"
+            value={chosen}
+            onChange={setDistance}
+            options={service.distances.map((d) => ({ value: d.id, label: d.label }))}
+          />
+        ) : (
           <>
             <label className="field" htmlFor="pg-from">
-              <span>From year</span>
-              <input id="pg-from" value={fromYear} onChange={(e) => setFromYear(e.target.value)} placeholder="2020" />
+              <span>From PIN code</span>
+              <input id="pg-from" inputMode="numeric" value={fromPin} onChange={(e) => setFromPin(e.target.value)} />
             </label>
             <label className="field" htmlFor="pg-to">
-              <span>To year</span>
-              <input id="pg-to" value={toYear} onChange={(e) => setToYear(e.target.value)} placeholder="2025" />
+              <span>To PIN code</span>
+              <input id="pg-to" inputMode="numeric" value={toPin} onChange={(e) => setToPin(e.target.value)} />
             </label>
           </>
         )}
-
         <button type="submit" className="button" disabled={loading}>
-          {loading ? 'Loading...' : 'Send request'}
+          {loading ? 'Loading...' : 'Get price'}
         </button>
       </form>
 
       <CodeSnippet label="curl" text={`curl "${origin}${lastPath}"`} />
 
       {error && <p className="notice notice--error" role="alert">{error}</p>}
-      {response && <JsonViewer label={`Response (${lastPath})`} data={response} />}
+      {response?.data?.results && (
+        <div className="notice" role="status">
+          {!response.data.decided && <p>The distance class is not settled. Possible prices, before GST:</p>}
+          <ul className="plain">
+            {response.data.results.map((r) => (
+              <li key={r.distance}>{`${r.distance_label}: Rs ${r.price_inr} plus GST`}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {response && <JsonViewer label="Response" data={response} />}
     </div>
   );
 }

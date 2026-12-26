@@ -12,7 +12,7 @@ export default function Footer() {
             Built by <a href={person.url} rel="noopener noreferrer">{person.name}</a>
           </p>
           <p>
-            Data: MoPSW via data.gov.in (<a href={LICENSE_URL} target="_blank" rel="noopener noreferrer">GODL</a>).
+            Rates: Gazette of India. PIN code states: data.gov.in (<a href={LICENSE_URL} target="_blank" rel="noopener noreferrer">GODL</a>).
           </p>
         </div>
         <nav className="footer-links" aria-label="Footer">

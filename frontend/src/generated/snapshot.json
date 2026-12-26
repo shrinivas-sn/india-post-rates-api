@@ -1,0 +1,623 @@
+{
+  "meta": {
+    "attribution": "Rates: The Gazette of India (Department of Posts notifications). PIN code states: India Post All India Pincode Directory, data.gov.in, Government Open Data License - India (GODL).",
+    "source_name": "The Gazette of India, Department of Posts notifications",
+    "source_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+    "license": "Gazette text: free to reproduce under section 52(1)(q)(i) of the Copyright Act, 1957. PIN code directory: GODL-India.",
+    "latest_fetched_at": "2026-12-26",
+    "checked_on": "2026-12-26",
+    "currency": "INR",
+    "gst": "Goods and Services Tax is charged extra, as applicable.",
+    "counts": {
+      "services": 10,
+      "rate_rows": 47,
+      "prices": 197,
+      "notifications": 3,
+      "pin_codes": 19486
+    },
+    "sources": [
+      {
+        "name": "S.O. 4241(E)",
+        "date": "2026-07-31",
+        "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+        "file": "SO-4241E-2026-07-31.pdf",
+        "copy": "official",
+        "sha256": "898d51298591ec739f6b5537d1bcc387fcd7b853c02ff9e3eb5c4443d9e0ebfc"
+      },
+      {
+        "name": "S.O. 4053(E)",
+        "date": "2026-07-23",
+        "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+        "file": "SO-4053E-2026-07-23.pdf",
+        "copy": "official",
+        "sha256": "c013c1afe0db37f57259f243cd80dcd84c8ed046ee0c7d781aec83a3b7fa8081"
+      },
+      {
+        "name": "S.O. 4375(E)",
+        "date": "2025-09-25",
+        "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+        "file": "SO-4375E-2025-09-25-abcaus-copy.pdf",
+        "copy": "third_party",
+        "sha256": "eee7f71cabf3dcf1343dde5df0e719dd49b3e858b03356838c6f36d5a36b9815"
+      },
+      {
+        "name": "S.O. 4375(E)",
+        "date": "2025-09-25",
+        "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+        "file": "SO-4375E-2025-09-25-dop-letter-copy.pdf",
+        "copy": "third_party",
+        "sha256": "ab32e6e2357245daa0371b4802720226ea652dc2c524ee71ee4c74d94a80f5a9"
+      },
+      {
+        "name": "All India Pincode Directory (via the indian-address-parser-api data files)",
+        "date": "2026-12-26",
+        "url": "https://data.gov.in/resource/all-india-pincode-directory-till-last-month",
+        "file": "pincodes/*.json",
+        "copy": "derived",
+        "sha256": "84191e8c090a1a7040699a10e1450873a9879ecf0c98770f823cea56b0ce0cbf"
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "india-post-parcel-retail",
+      "name": "India Post Parcel, retail",
+      "category": "parcel",
+      "customer": "retail",
+      "max_weight_g": 35000,
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "within_state",
+          "label": "Within State"
+        },
+        {
+          "id": "zone_metro",
+          "label": "Zone / Metro"
+        },
+        {
+          "id": "other_states",
+          "label": "Other States"
+        }
+      ],
+      "notification": "so-4241e-2026",
+      "table": "III",
+      "gst": "extra"
+    },
+    {
+      "id": "india-post-parcel-contractual",
+      "name": "India Post Parcel, contractual",
+      "category": "parcel",
+      "customer": "contractual",
+      "max_weight_g": 35000,
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "within_state",
+          "label": "Within State"
+        },
+        {
+          "id": "zone_metro",
+          "label": "Zone / Metro"
+        },
+        {
+          "id": "other_states",
+          "label": "Other States"
+        }
+      ],
+      "notification": "so-4241e-2026",
+      "table": "III",
+      "gst": "extra"
+    },
+    {
+      "id": "india-post-parcel-last-mile",
+      "name": "India Post Parcel Last Mile",
+      "category": "parcel",
+      "customer": "contractual",
+      "max_weight_g": 5000,
+      "distances": [
+        {
+          "id": "delivery_office",
+          "label": "Booked at the delivery office"
+        },
+        {
+          "id": "parcel_hub",
+          "label": "Booked at an identified parcel hub or processing centre"
+        }
+      ],
+      "notification": "so-4241e-2026",
+      "table": "III A",
+      "gst": "extra"
+    },
+    {
+      "id": "speed-post-parcel-retail",
+      "name": "Speed Post Parcel, retail",
+      "category": "parcel",
+      "customer": "retail",
+      "max_weight_g": 35000,
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "within_state",
+          "label": "Within State"
+        },
+        {
+          "id": "zone_metro",
+          "label": "Zone / Metro"
+        },
+        {
+          "id": "other_states",
+          "label": "Other States"
+        }
+      ],
+      "notification": "so-4241e-2026",
+      "table": "IV",
+      "gst": "extra"
+    },
+    {
+      "id": "speed-post-parcel-contractual",
+      "name": "Speed Post Parcel, contractual",
+      "category": "parcel",
+      "customer": "contractual",
+      "max_weight_g": 35000,
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "within_state",
+          "label": "Within State"
+        },
+        {
+          "id": "zone_metro",
+          "label": "Zone / Metro"
+        },
+        {
+          "id": "other_states",
+          "label": "Other States"
+        }
+      ],
+      "notification": "so-4241e-2026",
+      "table": "IV",
+      "gst": "extra"
+    },
+    {
+      "id": "speed-post-document-retail",
+      "name": "Speed Post Document",
+      "category": "document",
+      "customer": "retail",
+      "max_weight_g": 500,
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "upto_200_km",
+          "label": "Up to 200 km"
+        },
+        {
+          "id": "201_500_km",
+          "label": "201 to 500 km"
+        },
+        {
+          "id": "501_1000_km",
+          "label": "501 to 1000 km"
+        },
+        {
+          "id": "1001_2000_km",
+          "label": "1001 to 2000 km"
+        },
+        {
+          "id": "above_2000_km",
+          "label": "Above 2000 km"
+        }
+      ],
+      "notification": "so-4375e-2025",
+      "table": "IV A",
+      "gst": "extra"
+    },
+    {
+      "id": "speed-post-24-document-retail",
+      "name": "24 Speed Post Document, retail",
+      "category": "document",
+      "customer": "retail",
+      "max_weight_g": 500,
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "upto_200_km",
+          "label": "Up to 200 km"
+        },
+        {
+          "id": "201_500_km",
+          "label": "201 to 500 km"
+        },
+        {
+          "id": "501_1000_km",
+          "label": "501 to 1000 km"
+        },
+        {
+          "id": "1001_2000_km",
+          "label": "1001 to 2000 km"
+        },
+        {
+          "id": "above_2000_km",
+          "label": "Above 2000 km"
+        }
+      ],
+      "notification": "so-4053e-2026",
+      "table": "IV B",
+      "gst": "extra"
+    },
+    {
+      "id": "speed-post-48-document-retail",
+      "name": "48 Speed Post Document, retail",
+      "category": "document",
+      "customer": "retail",
+      "max_weight_g": 500,
+      "distances": [
+        {
+          "id": "local_upto_200_km",
+          "label": "Local, up to 200 km"
+        },
+        {
+          "id": "201_500_km",
+          "label": "201 to 500 km"
+        },
+        {
+          "id": "501_1000_km",
+          "label": "501 to 1000 km"
+        },
+        {
+          "id": "1001_2000_km",
+          "label": "1001 to 2000 km"
+        },
+        {
+          "id": "above_2000_km",
+          "label": "Above 2000 km"
+        }
+      ],
+      "notification": "so-4053e-2026",
+      "table": "IV C",
+      "gst": "extra"
+    },
+    {
+      "id": "speed-post-24-document-contractual",
+      "name": "24 Speed Post Document, contractual bulk",
+      "category": "document",
+      "customer": "contractual",
+      "max_weight_g": 500,
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "within_state",
+          "label": "Within State"
+        },
+        {
+          "id": "between_metro_cities",
+          "label": "Between Metro Cities"
+        },
+        {
+          "id": "rest_of_country",
+          "label": "Rest of Country"
+        }
+      ],
+      "notification": "so-4053e-2026",
+      "table": "IV E",
+      "gst": "extra"
+    },
+    {
+      "id": "speed-post-48-document-contractual",
+      "name": "48 Speed Post Document, contractual bulk",
+      "category": "document",
+      "customer": "contractual",
+      "max_weight_g": 500,
+      "distances": [
+        {
+          "id": "within_state",
+          "label": "Within State"
+        },
+        {
+          "id": "between_metro_cities",
+          "label": "Between Metro Cities"
+        },
+        {
+          "id": "rest_of_country",
+          "label": "Rest of Country"
+        }
+      ],
+      "notification": "so-4053e-2026",
+      "table": "IV F",
+      "gst": "extra"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "so-4241e-2026",
+      "number": "S.O. 4241(E)",
+      "date": "2026-07-31",
+      "in_force": "2026-08-01",
+      "title": "Post Office (Sixth Amendment) Regulations, 2026",
+      "tables": [
+        "III",
+        "III A",
+        "IV"
+      ],
+      "copy_type": "official",
+      "source_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+      "files": [
+        {
+          "file": "SO-4241E-2026-07-31.pdf",
+          "sha256": "898d51298591ec739f6b5537d1bcc387fcd7b853c02ff9e3eb5c4443d9e0ebfc",
+          "obtained_from": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+          "copy": "official"
+        }
+      ]
+    },
+    {
+      "id": "so-4053e-2026",
+      "number": "S.O. 4053(E)",
+      "date": "2026-07-23",
+      "in_force": "2026-08-01",
+      "title": "Post Office (Fifth Amendment) Regulations, 2026",
+      "tables": [
+        "IV B",
+        "IV C",
+        "IV E",
+        "IV F"
+      ],
+      "copy_type": "official",
+      "source_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+      "files": [
+        {
+          "file": "SO-4053E-2026-07-23.pdf",
+          "sha256": "c013c1afe0db37f57259f243cd80dcd84c8ed046ee0c7d781aec83a3b7fa8081",
+          "obtained_from": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+          "copy": "official"
+        }
+      ]
+    },
+    {
+      "id": "so-4375e-2025",
+      "number": "S.O. 4375(E)",
+      "date": "2025-09-25",
+      "in_force": "2025-10-01",
+      "title": "Post Office (Fourth Amendment) Regulations, 2025",
+      "tables": [
+        "IV A"
+      ],
+      "copy_type": "third_party",
+      "source_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+      "note": "Read from two third-party hosted copies (abcaus.in and a scanned Department of Posts circular), which agree. Not downloaded from an official server.",
+      "files": [
+        {
+          "file": "SO-4375E-2025-09-25-abcaus-copy.pdf",
+          "sha256": "eee7f71cabf3dcf1343dde5df0e719dd49b3e858b03356838c6f36d5a36b9815",
+          "obtained_from": "abcaus.in",
+          "copy": "third_party"
+        },
+        {
+          "file": "SO-4375E-2025-09-25-dop-letter-copy.pdf",
+          "sha256": "ab32e6e2357245daa0371b4802720226ea652dc2c524ee71ee4c74d94a80f5a9",
+          "obtained_from": "third-party host of the Department of Posts circular dated 26.09.2025",
+          "copy": "third_party"
+        }
+      ]
+    }
+  ],
+  "homeTables": [
+    {
+      "id": "speed-post-parcel-retail",
+      "name": "Speed Post Parcel, retail",
+      "table": "IV",
+      "notification": "S.O. 4241(E)",
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "within_state",
+          "label": "Within State"
+        },
+        {
+          "id": "zone_metro",
+          "label": "Zone / Metro"
+        },
+        {
+          "id": "other_states",
+          "label": "Other States"
+        }
+      ],
+      "rows": [
+        {
+          "slab_label": "Upto 500 grams",
+          "prices": {
+            "local": 28,
+            "within_state": 76,
+            "zone_metro": 82,
+            "other_states": 90
+          }
+        },
+        {
+          "slab_label": "501 to 1000 grams",
+          "prices": {
+            "local": 48,
+            "within_state": 101,
+            "zone_metro": 137,
+            "other_states": 143
+          }
+        },
+        {
+          "slab_label": "1001 to 1500 grams",
+          "prices": {
+            "local": 60,
+            "within_state": 130,
+            "zone_metro": 182,
+            "other_states": 228
+          }
+        },
+        {
+          "slab_label": "1501 to 2000 grams",
+          "prices": {
+            "local": 87,
+            "within_state": 178,
+            "zone_metro": 254,
+            "other_states": 319
+          }
+        },
+        {
+          "slab_label": "2001 to 3000 grams",
+          "prices": {
+            "local": 116,
+            "within_state": 243,
+            "zone_metro": 355,
+            "other_states": 450
+          }
+        },
+        {
+          "slab_label": "3001 to 4000 grams",
+          "prices": {
+            "local": 145,
+            "within_state": 298,
+            "zone_metro": 441,
+            "other_states": 560
+          }
+        },
+        {
+          "slab_label": "4001 to 5000 grams",
+          "prices": {
+            "local": 174,
+            "within_state": 361,
+            "zone_metro": 539,
+            "other_states": 686
+          }
+        },
+        {
+          "slab_label": "Every additional 1 kilogram",
+          "prices": {
+            "local": 35,
+            "within_state": 60,
+            "zone_metro": 95,
+            "other_states": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "india-post-parcel-retail",
+      "name": "India Post Parcel, retail",
+      "table": "III",
+      "notification": "S.O. 4241(E)",
+      "distances": [
+        {
+          "id": "local",
+          "label": "Local"
+        },
+        {
+          "id": "within_state",
+          "label": "Within State"
+        },
+        {
+          "id": "zone_metro",
+          "label": "Zone / Metro"
+        },
+        {
+          "id": "other_states",
+          "label": "Other States"
+        }
+      ],
+      "rows": [
+        {
+          "slab_label": "Upto 500 grams",
+          "prices": {
+            "local": 28,
+            "within_state": 65,
+            "zone_metro": 70,
+            "other_states": 72
+          }
+        },
+        {
+          "slab_label": "501 to 1000 grams",
+          "prices": {
+            "local": 48,
+            "within_state": 91,
+            "zone_metro": 106,
+            "other_states": 114
+          }
+        },
+        {
+          "slab_label": "1001 to 1500 grams",
+          "prices": {
+            "local": 60,
+            "within_state": 117,
+            "zone_metro": 142,
+            "other_states": 171
+          }
+        },
+        {
+          "slab_label": "1501 to 2000 grams",
+          "prices": {
+            "local": 87,
+            "within_state": 160,
+            "zone_metro": 198,
+            "other_states": 239
+          }
+        },
+        {
+          "slab_label": "2001 to 3000 grams",
+          "prices": {
+            "local": 116,
+            "within_state": 219,
+            "zone_metro": 277,
+            "other_states": 337
+          }
+        },
+        {
+          "slab_label": "3001 to 4000 grams",
+          "prices": {
+            "local": 145,
+            "within_state": 268,
+            "zone_metro": 344,
+            "other_states": 420
+          }
+        },
+        {
+          "slab_label": "4001 to 5000 grams",
+          "prices": {
+            "local": 174,
+            "within_state": 324,
+            "zone_metro": 420,
+            "other_states": 515
+          }
+        },
+        {
+          "slab_label": "Every additional 1 kilogram",
+          "prices": {
+            "local": 30,
+            "within_state": 50,
+            "zone_metro": 70,
+            "other_states": 90
+          }
+        }
+      ]
+    }
+  ]
+}
