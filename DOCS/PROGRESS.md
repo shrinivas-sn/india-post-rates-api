@@ -30,3 +30,8 @@ Next: remaining checks, then prove 3 records.
 | speed-post-48-document-retail, 400 g, above_2000_km -> 121 | S.O. 4053(E) Table IV C: `251 grams to 500 grams 91 98 107 112 121` |
 
 Next: lead publishes (`swarm/PUBLISH.md`), then re-run pre-pr and production checks.
+
+## 6. Four checker faults fixed (26/12/2026 21:46)
+NCR Local, clarification wording, S.O. 3891(E) declared as not read, unknown parameters 400 and APS note.
+`verify` -> exit 0 (23 + 2 + 1 tests, SEO 0 errors); real-data-gate 0; `ui-audit` 0; manifest valid.
+Next: lead publishes.
