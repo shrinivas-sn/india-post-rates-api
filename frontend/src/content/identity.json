@@ -158,6 +158,11 @@
       "oneLiner": "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official…"
     },
     {
+      "name": "India Medicine Schedules API",
+      "portal": "https://india-medicine-schedules-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for India's Schedule H, H1 and X medicines: which schedule a drug is in, the selling rule, and the Gazette changes."
+    },
+    {
       "name": "India National Qualifications Register (NSQF) API",
       "portal": "https://india-nsqf-api.vercel.app",
       "oneLiner": "Free, keyless REST API over about 2,800 NCVET National Skills Qualifications Framework (NSQF) qualifications from nqr.gov.in."
@@ -206,6 +211,11 @@
       "name": "India Supreme Court Judgments API",
       "portal": "https://india-supreme-court-judgments-api.vercel.app",
       "oneLiner": "Free, keyless REST API for Indian Supreme Court judgment metadata (1950–2025+) with links to official judgment PDFs."
+    },
+    {
+      "name": "India TDS and TCS Rates API",
+      "portal": "https://india-tds-rates-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for TDS and TCS rates and thresholds under the Income-tax Act 2025, as amended by the Finance Act 2026"
     },
     {
       "name": "Indian Address Parser API",
