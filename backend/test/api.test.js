@@ -36,7 +36,7 @@ test('list routes', async () => {
   assert.equal((await get('/v1/rates?service=speed-post-parcel-retail')).body.meta.count, 8);
   assert.equal((await get('/v1/notifications')).body.meta.count, 3);
   assert.equal((await get('/v1/meta')).status, 200);
-  assert.equal((await get('/v1/services?category=cargo')).status, 404);
+  assert.equal((await get('/v1/services?category=bogus')).status, 404);
 });
 
 test('price by distance', async () => {
