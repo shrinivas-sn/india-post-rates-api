@@ -1,0 +1,74 @@
+[
+ {
+  "id": "so-4241e-2026",
+  "number": "S.O. 4241(E)",
+  "date": "2026-07-31",
+  "in_force": "2026-08-01",
+  "title": "Post Office (Sixth Amendment) Regulations, 2026",
+  "tables": [
+   "III",
+   "III A",
+   "IV"
+  ],
+  "copy_type": "official",
+  "source_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+  "files": [
+   {
+    "file": "SO-4241E-2026-07-31.pdf",
+    "sha256": "898d51298591ec739f6b5537d1bcc387fcd7b853c02ff9e3eb5c4443d9e0ebfc",
+    "obtained_from": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+    "copy": "official"
+   }
+  ]
+ },
+ {
+  "id": "so-4053e-2026",
+  "number": "S.O. 4053(E)",
+  "date": "2026-07-23",
+  "in_force": "2026-08-01",
+  "title": "Post Office (Fifth Amendment) Regulations, 2026",
+  "tables": [
+   "IV B",
+   "IV C",
+   "IV E",
+   "IV F"
+  ],
+  "copy_type": "official",
+  "source_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+  "files": [
+   {
+    "file": "SO-4053E-2026-07-23.pdf",
+    "sha256": "c013c1afe0db37f57259f243cd80dcd84c8ed046ee0c7d781aec83a3b7fa8081",
+    "obtained_from": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+    "copy": "official"
+   }
+  ]
+ },
+ {
+  "id": "so-4375e-2025",
+  "number": "S.O. 4375(E)",
+  "date": "2025-09-25",
+  "in_force": "2025-10-01",
+  "title": "Post Office (Fourth Amendment) Regulations, 2025",
+  "tables": [
+   "IV A"
+  ],
+  "copy_type": "third_party",
+  "source_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+  "note": "Read from two third-party hosted copies (abcaus.in and a scanned Department of Posts circular), which agree. Not downloaded from an official server.",
+  "files": [
+   {
+    "file": "SO-4375E-2025-09-25-abcaus-copy.pdf",
+    "sha256": "eee7f71cabf3dcf1343dde5df0e719dd49b3e858b03356838c6f36d5a36b9815",
+    "obtained_from": "abcaus.in",
+    "copy": "third_party"
+   },
+   {
+    "file": "SO-4375E-2025-09-25-dop-letter-copy.pdf",
+    "sha256": "ab32e6e2357245daa0371b4802720226ea652dc2c524ee71ee4c74d94a80f5a9",
+    "obtained_from": "third-party host of the Department of Posts circular dated 26.09.2025",
+    "copy": "third_party"
+   }
+  ]
+ }
+]

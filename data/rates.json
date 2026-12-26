@@ -1,0 +1,857 @@
+[
+ {
+  "service_id": "india-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "Upto 500 grams",
+  "min_g": 1,
+  "max_g": 500,
+  "prices": {
+   "local": 28,
+   "within_state": 65,
+   "zone_metro": 70,
+   "other_states": 72
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "501 to 1000 grams",
+  "min_g": 501,
+  "max_g": 1000,
+  "prices": {
+   "local": 48,
+   "within_state": 91,
+   "zone_metro": 106,
+   "other_states": 114
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "1001 to 1500 grams",
+  "min_g": 1001,
+  "max_g": 1500,
+  "prices": {
+   "local": 60,
+   "within_state": 117,
+   "zone_metro": 142,
+   "other_states": 171
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "1501 to 2000 grams",
+  "min_g": 1501,
+  "max_g": 2000,
+  "prices": {
+   "local": 87,
+   "within_state": 160,
+   "zone_metro": 198,
+   "other_states": 239
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "2001 to 3000 grams",
+  "min_g": 2001,
+  "max_g": 3000,
+  "prices": {
+   "local": 116,
+   "within_state": 219,
+   "zone_metro": 277,
+   "other_states": 337
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "3001 to 4000 grams",
+  "min_g": 3001,
+  "max_g": 4000,
+  "prices": {
+   "local": 145,
+   "within_state": 268,
+   "zone_metro": 344,
+   "other_states": 420
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "4001 to 5000 grams",
+  "min_g": 4001,
+  "max_g": 5000,
+  "prices": {
+   "local": 174,
+   "within_state": 324,
+   "zone_metro": 420,
+   "other_states": 515
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-retail",
+  "type": "additional_kg",
+  "slab_label": "Every additional 1 kilogram",
+  "min_g": 5001,
+  "max_g": 35000,
+  "prices": {
+   "local": 30,
+   "within_state": 50,
+   "zone_metro": 70,
+   "other_states": 90
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "Upto 500 grams",
+  "min_g": 1,
+  "max_g": 500,
+  "prices": {
+   "local": 27,
+   "within_state": 31,
+   "zone_metro": 34,
+   "other_states": 35
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "501 to 1000 grams",
+  "min_g": 501,
+  "max_g": 1000,
+  "prices": {
+   "local": 31,
+   "within_state": 44,
+   "zone_metro": 51,
+   "other_states": 57
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "1001 to 1500 grams",
+  "min_g": 1001,
+  "max_g": 1500,
+  "prices": {
+   "local": 36,
+   "within_state": 58,
+   "zone_metro": 70,
+   "other_states": 80
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "1501 to 2000 grams",
+  "min_g": 1501,
+  "max_g": 2000,
+  "prices": {
+   "local": 45,
+   "within_state": 80,
+   "zone_metro": 100,
+   "other_states": 115
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "2001 to 3000 grams",
+  "min_g": 2001,
+  "max_g": 3000,
+  "prices": {
+   "local": 57,
+   "within_state": 100,
+   "zone_metro": 125,
+   "other_states": 145
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "3001 to 4000 grams",
+  "min_g": 3001,
+  "max_g": 4000,
+  "prices": {
+   "local": 69,
+   "within_state": 120,
+   "zone_metro": 150,
+   "other_states": 175
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "4001 to 5000 grams",
+  "min_g": 4001,
+  "max_g": 5000,
+  "prices": {
+   "local": 81,
+   "within_state": 140,
+   "zone_metro": 175,
+   "other_states": 205
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-contractual",
+  "type": "additional_kg",
+  "slab_label": "Every additional 1 kilogram",
+  "min_g": 5001,
+  "max_g": 35000,
+  "prices": {
+   "local": 15,
+   "within_state": 20,
+   "zone_metro": 25,
+   "other_states": 30
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-last-mile",
+  "type": "slab",
+  "slab_label": "Upto 2000 grams",
+  "min_g": 1,
+  "max_g": 2000,
+  "prices": {
+   "delivery_office": 15,
+   "parcel_hub": 20
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III A",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "india-post-parcel-last-mile",
+  "type": "slab",
+  "slab_label": "2001 to 5000 grams",
+  "min_g": 2001,
+  "max_g": 5000,
+  "prices": {
+   "delivery_office": 22,
+   "parcel_hub": 35
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "III A",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "Upto 500 grams",
+  "min_g": 1,
+  "max_g": 500,
+  "prices": {
+   "local": 28,
+   "within_state": 76,
+   "zone_metro": 82,
+   "other_states": 90
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "501 to 1000 grams",
+  "min_g": 501,
+  "max_g": 1000,
+  "prices": {
+   "local": 48,
+   "within_state": 101,
+   "zone_metro": 137,
+   "other_states": 143
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "1001 to 1500 grams",
+  "min_g": 1001,
+  "max_g": 1500,
+  "prices": {
+   "local": 60,
+   "within_state": 130,
+   "zone_metro": 182,
+   "other_states": 228
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "1501 to 2000 grams",
+  "min_g": 1501,
+  "max_g": 2000,
+  "prices": {
+   "local": 87,
+   "within_state": 178,
+   "zone_metro": 254,
+   "other_states": 319
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "2001 to 3000 grams",
+  "min_g": 2001,
+  "max_g": 3000,
+  "prices": {
+   "local": 116,
+   "within_state": 243,
+   "zone_metro": 355,
+   "other_states": 450
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "3001 to 4000 grams",
+  "min_g": 3001,
+  "max_g": 4000,
+  "prices": {
+   "local": 145,
+   "within_state": 298,
+   "zone_metro": 441,
+   "other_states": 560
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-retail",
+  "type": "slab",
+  "slab_label": "4001 to 5000 grams",
+  "min_g": 4001,
+  "max_g": 5000,
+  "prices": {
+   "local": 174,
+   "within_state": 361,
+   "zone_metro": 539,
+   "other_states": 686
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-retail",
+  "type": "additional_kg",
+  "slab_label": "Every additional 1 kilogram",
+  "min_g": 5001,
+  "max_g": 35000,
+  "prices": {
+   "local": 35,
+   "within_state": 60,
+   "zone_metro": 95,
+   "other_states": 120
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "Upto 500 grams",
+  "min_g": 1,
+  "max_g": 500,
+  "prices": {
+   "local": 28,
+   "within_state": 36,
+   "zone_metro": 40,
+   "other_states": 47
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 6
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "501 to 1000 grams",
+  "min_g": 501,
+  "max_g": 1000,
+  "prices": {
+   "local": 31,
+   "within_state": 49,
+   "zone_metro": 65,
+   "other_states": 71
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 6
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "1001 to 1500 grams",
+  "min_g": 1001,
+  "max_g": 1500,
+  "prices": {
+   "local": 36,
+   "within_state": 64,
+   "zone_metro": 110,
+   "other_states": 150
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 6
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "1501 to 2000 grams",
+  "min_g": 1501,
+  "max_g": 2000,
+  "prices": {
+   "local": 45,
+   "within_state": 89,
+   "zone_metro": 140,
+   "other_states": 190
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 6
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "2001 to 3000 grams",
+  "min_g": 2001,
+  "max_g": 3000,
+  "prices": {
+   "local": 57,
+   "within_state": 111,
+   "zone_metro": 190,
+   "other_states": 250
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 6
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "3001 to 4000 grams",
+  "min_g": 3001,
+  "max_g": 4000,
+  "prices": {
+   "local": 69,
+   "within_state": 133,
+   "zone_metro": 235,
+   "other_states": 305
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 6
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-contractual",
+  "type": "slab",
+  "slab_label": "4001 to 5000 grams",
+  "min_g": 4001,
+  "max_g": 5000,
+  "prices": {
+   "local": 81,
+   "within_state": 156,
+   "zone_metro": 275,
+   "other_states": 350
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 6
+  }
+ },
+ {
+  "service_id": "speed-post-parcel-contractual",
+  "type": "additional_kg",
+  "slab_label": "Every additional 1 kilogram",
+  "min_g": 5001,
+  "max_g": 35000,
+  "prices": {
+   "local": 15,
+   "within_state": 25,
+   "zone_metro": 60,
+   "other_states": 65
+  },
+  "source": {
+   "notification": "so-4241e-2026",
+   "table": "IV",
+   "page": 6
+  }
+ },
+ {
+  "service_id": "speed-post-document-retail",
+  "type": "slab",
+  "slab_label": "Up to 50 grams",
+  "min_g": 1,
+  "max_g": 50,
+  "prices": {
+   "local": 19,
+   "upto_200_km": 47,
+   "201_500_km": 47,
+   "501_1000_km": 47,
+   "1001_2000_km": 47,
+   "above_2000_km": 47
+  },
+  "source": {
+   "notification": "so-4375e-2025",
+   "table": "IV A",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-document-retail",
+  "type": "slab",
+  "slab_label": "51 to 250 grams",
+  "min_g": 51,
+  "max_g": 250,
+  "prices": {
+   "local": 24,
+   "upto_200_km": 59,
+   "201_500_km": 63,
+   "501_1000_km": 68,
+   "1001_2000_km": 72,
+   "above_2000_km": 77
+  },
+  "source": {
+   "notification": "so-4375e-2025",
+   "table": "IV A",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-document-retail",
+  "type": "slab",
+  "slab_label": "251 to 500 grams",
+  "min_g": 251,
+  "max_g": 500,
+  "prices": {
+   "local": 28,
+   "upto_200_km": 70,
+   "201_500_km": 75,
+   "501_1000_km": 82,
+   "1001_2000_km": 86,
+   "above_2000_km": 93
+  },
+  "source": {
+   "notification": "so-4375e-2025",
+   "table": "IV A",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-24-document-retail",
+  "type": "slab",
+  "slab_label": "Up to 50 grams",
+  "min_g": 1,
+  "max_g": 50,
+  "prices": {
+   "local": 38,
+   "upto_200_km": 94,
+   "201_500_km": 94,
+   "501_1000_km": 94,
+   "1001_2000_km": 94,
+   "above_2000_km": 94
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV B",
+   "page": 4
+  }
+ },
+ {
+  "service_id": "speed-post-24-document-retail",
+  "type": "slab",
+  "slab_label": "51 to 250 grams",
+  "min_g": 51,
+  "max_g": 250,
+  "prices": {
+   "local": 48,
+   "upto_200_km": 118,
+   "201_500_km": 126,
+   "501_1000_km": 136,
+   "1001_2000_km": 144,
+   "above_2000_km": 154
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV B",
+   "page": 4
+  }
+ },
+ {
+  "service_id": "speed-post-24-document-retail",
+  "type": "slab",
+  "slab_label": "251 to 500 grams",
+  "min_g": 251,
+  "max_g": 500,
+  "prices": {
+   "local": 56,
+   "upto_200_km": 140,
+   "201_500_km": 150,
+   "501_1000_km": 164,
+   "1001_2000_km": 172,
+   "above_2000_km": 186
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV B",
+   "page": 4
+  }
+ },
+ {
+  "service_id": "speed-post-48-document-retail",
+  "type": "slab",
+  "slab_label": "Up to 50 grams",
+  "min_g": 1,
+  "max_g": 50,
+  "prices": {
+   "local_upto_200_km": 61,
+   "201_500_km": 61,
+   "501_1000_km": 61,
+   "1001_2000_km": 61,
+   "above_2000_km": 61
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV C",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-48-document-retail",
+  "type": "slab",
+  "slab_label": "51 to 250 grams",
+  "min_g": 51,
+  "max_g": 250,
+  "prices": {
+   "local_upto_200_km": 77,
+   "201_500_km": 82,
+   "501_1000_km": 88,
+   "1001_2000_km": 94,
+   "above_2000_km": 100
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV C",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-48-document-retail",
+  "type": "slab",
+  "slab_label": "251 to 500 grams",
+  "min_g": 251,
+  "max_g": 500,
+  "prices": {
+   "local_upto_200_km": 91,
+   "201_500_km": 98,
+   "501_1000_km": 107,
+   "1001_2000_km": 112,
+   "above_2000_km": 121
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV C",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-24-document-contractual",
+  "type": "slab",
+  "slab_label": "Up to 50 grams",
+  "min_g": 1,
+  "max_g": 50,
+  "prices": {
+   "local": 38,
+   "within_state": 50,
+   "between_metro_cities": 68,
+   "rest_of_country": 70
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV E",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-24-document-contractual",
+  "type": "slab",
+  "slab_label": "51 to 500 grams",
+  "min_g": 51,
+  "max_g": 500,
+  "prices": {
+   "local": 48,
+   "within_state": 60,
+   "between_metro_cities": 94,
+   "rest_of_country": 100
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV E",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-48-document-contractual",
+  "type": "slab",
+  "slab_label": "Up to 50 grams",
+  "min_g": 1,
+  "max_g": 50,
+  "prices": {
+   "within_state": 48,
+   "between_metro_cities": 56,
+   "rest_of_country": 60
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV F",
+   "page": 5
+  }
+ },
+ {
+  "service_id": "speed-post-48-document-contractual",
+  "type": "slab",
+  "slab_label": "51 to 500 grams",
+  "min_g": 51,
+  "max_g": 500,
+  "prices": {
+   "within_state": 59,
+   "between_metro_cities": 70,
+   "rest_of_country": 72
+  },
+  "source": {
+   "notification": "so-4053e-2026",
+   "table": "IV F",
+   "page": 5
+  }
+ }
+]

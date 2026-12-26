@@ -1,0 +1,290 @@
+[
+ {
+  "id": "india-post-parcel-retail",
+  "name": "India Post Parcel, retail",
+  "category": "parcel",
+  "customer": "retail",
+  "max_weight_g": 35000,
+  "distances": [
+   {
+    "id": "local",
+    "label": "Local"
+   },
+   {
+    "id": "within_state",
+    "label": "Within State"
+   },
+   {
+    "id": "zone_metro",
+    "label": "Zone / Metro"
+   },
+   {
+    "id": "other_states",
+    "label": "Other States"
+   }
+  ],
+  "notification": "so-4241e-2026",
+  "table": "III",
+  "gst": "extra"
+ },
+ {
+  "id": "india-post-parcel-contractual",
+  "name": "India Post Parcel, contractual",
+  "category": "parcel",
+  "customer": "contractual",
+  "max_weight_g": 35000,
+  "distances": [
+   {
+    "id": "local",
+    "label": "Local"
+   },
+   {
+    "id": "within_state",
+    "label": "Within State"
+   },
+   {
+    "id": "zone_metro",
+    "label": "Zone / Metro"
+   },
+   {
+    "id": "other_states",
+    "label": "Other States"
+   }
+  ],
+  "notification": "so-4241e-2026",
+  "table": "III",
+  "gst": "extra"
+ },
+ {
+  "id": "india-post-parcel-last-mile",
+  "name": "India Post Parcel Last Mile",
+  "category": "parcel",
+  "customer": "contractual",
+  "max_weight_g": 5000,
+  "distances": [
+   {
+    "id": "delivery_office",
+    "label": "Booked at the delivery office"
+   },
+   {
+    "id": "parcel_hub",
+    "label": "Booked at an identified parcel hub or processing centre"
+   }
+  ],
+  "notification": "so-4241e-2026",
+  "table": "III A",
+  "gst": "extra"
+ },
+ {
+  "id": "speed-post-parcel-retail",
+  "name": "Speed Post Parcel, retail",
+  "category": "parcel",
+  "customer": "retail",
+  "max_weight_g": 35000,
+  "distances": [
+   {
+    "id": "local",
+    "label": "Local"
+   },
+   {
+    "id": "within_state",
+    "label": "Within State"
+   },
+   {
+    "id": "zone_metro",
+    "label": "Zone / Metro"
+   },
+   {
+    "id": "other_states",
+    "label": "Other States"
+   }
+  ],
+  "notification": "so-4241e-2026",
+  "table": "IV",
+  "gst": "extra"
+ },
+ {
+  "id": "speed-post-parcel-contractual",
+  "name": "Speed Post Parcel, contractual",
+  "category": "parcel",
+  "customer": "contractual",
+  "max_weight_g": 35000,
+  "distances": [
+   {
+    "id": "local",
+    "label": "Local"
+   },
+   {
+    "id": "within_state",
+    "label": "Within State"
+   },
+   {
+    "id": "zone_metro",
+    "label": "Zone / Metro"
+   },
+   {
+    "id": "other_states",
+    "label": "Other States"
+   }
+  ],
+  "notification": "so-4241e-2026",
+  "table": "IV",
+  "gst": "extra"
+ },
+ {
+  "id": "speed-post-document-retail",
+  "name": "Speed Post Document",
+  "category": "document",
+  "customer": "retail",
+  "max_weight_g": 500,
+  "distances": [
+   {
+    "id": "local",
+    "label": "Local"
+   },
+   {
+    "id": "upto_200_km",
+    "label": "Up to 200 km"
+   },
+   {
+    "id": "201_500_km",
+    "label": "201 to 500 km"
+   },
+   {
+    "id": "501_1000_km",
+    "label": "501 to 1000 km"
+   },
+   {
+    "id": "1001_2000_km",
+    "label": "1001 to 2000 km"
+   },
+   {
+    "id": "above_2000_km",
+    "label": "Above 2000 km"
+   }
+  ],
+  "notification": "so-4375e-2025",
+  "table": "IV A",
+  "gst": "extra"
+ },
+ {
+  "id": "speed-post-24-document-retail",
+  "name": "24 Speed Post Document, retail",
+  "category": "document",
+  "customer": "retail",
+  "max_weight_g": 500,
+  "distances": [
+   {
+    "id": "local",
+    "label": "Local"
+   },
+   {
+    "id": "upto_200_km",
+    "label": "Up to 200 km"
+   },
+   {
+    "id": "201_500_km",
+    "label": "201 to 500 km"
+   },
+   {
+    "id": "501_1000_km",
+    "label": "501 to 1000 km"
+   },
+   {
+    "id": "1001_2000_km",
+    "label": "1001 to 2000 km"
+   },
+   {
+    "id": "above_2000_km",
+    "label": "Above 2000 km"
+   }
+  ],
+  "notification": "so-4053e-2026",
+  "table": "IV B",
+  "gst": "extra"
+ },
+ {
+  "id": "speed-post-48-document-retail",
+  "name": "48 Speed Post Document, retail",
+  "category": "document",
+  "customer": "retail",
+  "max_weight_g": 500,
+  "distances": [
+   {
+    "id": "local_upto_200_km",
+    "label": "Local, up to 200 km"
+   },
+   {
+    "id": "201_500_km",
+    "label": "201 to 500 km"
+   },
+   {
+    "id": "501_1000_km",
+    "label": "501 to 1000 km"
+   },
+   {
+    "id": "1001_2000_km",
+    "label": "1001 to 2000 km"
+   },
+   {
+    "id": "above_2000_km",
+    "label": "Above 2000 km"
+   }
+  ],
+  "notification": "so-4053e-2026",
+  "table": "IV C",
+  "gst": "extra"
+ },
+ {
+  "id": "speed-post-24-document-contractual",
+  "name": "24 Speed Post Document, contractual bulk",
+  "category": "document",
+  "customer": "contractual",
+  "max_weight_g": 500,
+  "distances": [
+   {
+    "id": "local",
+    "label": "Local"
+   },
+   {
+    "id": "within_state",
+    "label": "Within State"
+   },
+   {
+    "id": "between_metro_cities",
+    "label": "Between Metro Cities"
+   },
+   {
+    "id": "rest_of_country",
+    "label": "Rest of Country"
+   }
+  ],
+  "notification": "so-4053e-2026",
+  "table": "IV E",
+  "gst": "extra"
+ },
+ {
+  "id": "speed-post-48-document-contractual",
+  "name": "48 Speed Post Document, contractual bulk",
+  "category": "document",
+  "customer": "contractual",
+  "max_weight_g": 500,
+  "distances": [
+   {
+    "id": "within_state",
+    "label": "Within State"
+   },
+   {
+    "id": "between_metro_cities",
+    "label": "Between Metro Cities"
+   },
+   {
+    "id": "rest_of_country",
+    "label": "Rest of Country"
+   }
+  ],
+  "notification": "so-4053e-2026",
+  "table": "IV F",
+  "gst": "extra"
+ }
+]

@@ -1,0 +1,59 @@
+{
+ "attribution": "Rates: The Gazette of India (Department of Posts notifications). PIN code states: India Post All India Pincode Directory, data.gov.in, Government Open Data License - India (GODL).",
+ "source_name": "The Gazette of India, Department of Posts notifications",
+ "source_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+ "license": "Gazette text: free to reproduce under section 52(1)(q)(i) of the Copyright Act, 1957. PIN code directory: GODL-India.",
+ "latest_fetched_at": "2026-12-26",
+ "checked_on": "2026-12-26",
+ "currency": "INR",
+ "gst": "Goods and Services Tax is charged extra, as applicable.",
+ "counts": {
+  "services": 10,
+  "rate_rows": 47,
+  "prices": 197,
+  "notifications": 3,
+  "pin_codes": 19486
+ },
+ "sources": [
+  {
+   "name": "S.O. 4241(E)",
+   "date": "2026-07-31",
+   "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+   "file": "SO-4241E-2026-07-31.pdf",
+   "copy": "official",
+   "sha256": "898d51298591ec739f6b5537d1bcc387fcd7b853c02ff9e3eb5c4443d9e0ebfc"
+  },
+  {
+   "name": "S.O. 4053(E)",
+   "date": "2026-07-23",
+   "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+   "file": "SO-4053E-2026-07-23.pdf",
+   "copy": "official",
+   "sha256": "c013c1afe0db37f57259f243cd80dcd84c8ed046ee0c7d781aec83a3b7fa8081"
+  },
+  {
+   "name": "S.O. 4375(E)",
+   "date": "2025-09-25",
+   "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+   "file": "SO-4375E-2025-09-25-abcaus-copy.pdf",
+   "copy": "third_party",
+   "sha256": "eee7f71cabf3dcf1343dde5df0e719dd49b3e858b03356838c6f36d5a36b9815"
+  },
+  {
+   "name": "S.O. 4375(E)",
+   "date": "2025-09-25",
+   "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+   "file": "SO-4375E-2025-09-25-dop-letter-copy.pdf",
+   "copy": "third_party",
+   "sha256": "ab32e6e2357245daa0371b4802720226ea652dc2c524ee71ee4c74d94a80f5a9"
+  },
+  {
+   "name": "All India Pincode Directory (via the indian-address-parser-api data files)",
+   "date": "2026-12-26",
+   "url": "https://data.gov.in/resource/all-india-pincode-directory-till-last-month",
+   "file": "pincodes/*.json",
+   "copy": "derived",
+   "sha256": "84191e8c090a1a7040699a10e1450873a9879ecf0c98770f823cea56b0ce0cbf"
+  }
+ ]
+}
