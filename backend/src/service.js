@@ -142,7 +142,7 @@ function createRatesService(options = {}) {
     }
     const ids = has('zone_metro') ? ['zone_metro', 'other_states'] : ['between_metro_cities', 'rest_of_country'];
     const notes = [
-      'The PIN codes are in different states. No official list of zones or metro cities was found, so both possible prices are given and neither is chosen.',
+      'The PIN codes are in different states, so more than one price is possible and none is chosen. A Department of Posts clarification of 5 August 2026 is reported to list the zones and six metro cities; only a second-hand copy was found, so it is not used to choose a price.',
     ];
     if (has('local')) {
       if (NCR_STATES.has(from.state) && NCR_STATES.has(to.state)) {

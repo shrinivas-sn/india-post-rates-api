@@ -21,7 +21,7 @@ Prices are in rupees, before GST. 100 requests per 15 minutes per IP address on 
 
 ## Limits
 
-- An official list of India Post zones and metro cities: across states, PIN code requests return both possible prices
+- A choice between Zone / Metro and Other States from PIN codes: A Department of Posts clarification of 5 August 2026 is reported to list the zones and six metro cities; only a second-hand copy was found, so it is not used to choose a price.
 - A definition of Local: same-state PIN code requests return Within State and Local
 - Pricing from PIN codes for services priced by kilometre bands
 - A volumetric weight formula
@@ -51,5 +51,5 @@ Code: MIT. Rates: The Gazette of India, Department of Posts notifications. PIN c
 ## Built by
 
 Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-post-rates-api.vercel.app/about).
-More free India data APIs by Shrinivas Nemagoudar: [30 more on the About page](https://india-post-rates-api.vercel.app/about#more-apis).
+More free India data APIs by Shrinivas Nemagoudar: [33 more on the About page](https://india-post-rates-api.vercel.app/about#more-apis).
 <!-- identity:end -->

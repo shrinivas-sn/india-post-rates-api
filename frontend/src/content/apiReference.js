@@ -3,7 +3,7 @@ export const API_ENDPOINTS = [
     id: 'calculate',
     method: 'GET',
     path: '/v1/calculate',
-    summary: 'Price for one item. Give a distance class, or a from and to PIN code. GST is extra.',
+    summary: 'Price for one item. Give a distance class, or a from and to PIN code. GST is extra. Across states, PIN codes leave the class undecided: A Department of Posts clarification of 5 August 2026 is reported to list the zones and six metro cities; only a second-hand copy was found, so it is not used to choose a price.',
     query: 'service (required), weight_g (required, whole grams), and either distance, or from_pin and to_pin',
     params: ['service', 'weight_g', 'distance', 'from_pin', 'to_pin'],
     example: '/v1/calculate?service=speed-post-parcel-retail&weight_g=750&distance=other_states',

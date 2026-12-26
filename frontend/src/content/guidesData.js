@@ -36,7 +36,7 @@ export const GUIDES = [
       },
       {
         heading: 'Different states',
-        body: 'Across states the price is either Zone / Metro or Other States. No official list of zones or metro cities was found, so both prices are returned and neither is chosen.',
+        body: 'Across states the price is Zone / Metro or Other States, and both are returned. A Department of Posts clarification of 5 August 2026 is reported to list the zones and six metro cities; only a second-hand copy was found, so it is not used to choose a price. Between Delhi, Haryana, Uttar Pradesh and Rajasthan, Local is added as a third possibility.',
       },
       {
         heading: 'Documents',

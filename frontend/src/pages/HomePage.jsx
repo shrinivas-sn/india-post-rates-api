@@ -69,8 +69,9 @@ export default function HomePage({ origin }) {
         <div className="wrap measure">
           <h2>What it does not decide</h2>
           <p>
-            No official list of India Post zones or metro cities, and no definition of Local, was found. When two PIN
-            codes allow more than one price, the answer gives each one and marks itself undecided. See{' '}
+            A Department of Posts clarification of 5 August 2026 is reported to list the zones and six metro cities;
+            only a second-hand copy was found, so it is not used to choose a price. When two PIN codes allow more than
+            one price, the answer gives each one and marks itself undecided. See{' '}
             <Link to="/status">sources and coverage</Link>.
           </p>
         </div>

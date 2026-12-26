@@ -64,7 +64,7 @@
     "sourceUrl": "https://www.indiapost.gov.in/documents/gazzettenotifications",
     "sourceLicense": "Gazette text: free to reproduce under section 52(1)(q)(i) of the Copyright Act, 1957. PIN code directory: Government Open Data License - India (GODL), https://www.data.gov.in/Godl.",
     "notProvided": [
-      "An official list of India Post zones and metro cities: across states, PIN code requests return both possible prices",
+      "A choice between Zone / Metro and Other States from PIN codes: A Department of Posts clarification of 5 August 2026 is reported to list the zones and six metro cities; only a second-hand copy was found, so it is not used to choose a price.",
       "A definition of Local: same-state PIN code requests return Within State and Local",
       "Pricing from PIN codes for services priced by kilometre bands",
       "A volumetric weight formula",
@@ -147,9 +147,19 @@
       "oneLiner": "LGD India Administrative Hierarchy API - states, districts, sub-districts, blocks with official LGD codes"
     },
     {
+      "name": "India Limitation Periods API",
+      "portal": "https://india-limitation-periods-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for the 137 articles of India's Limitation Act, 1963, with search and a deadline estimate."
+    },
+    {
       "name": "India Major Ports Cargo API",
       "portal": "https://india-major-ports-cargo-api.vercel.app",
       "oneLiner": "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official…"
+    },
+    {
+      "name": "India Medicine Schedules API",
+      "portal": "https://india-medicine-schedules-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for India's Schedule H, H1 and X medicines: which schedule a drug is in, the selling rule, and the Gazette changes."
     },
     {
       "name": "India National Qualifications Register (NSQF) API",
@@ -200,6 +210,11 @@
       "name": "India Supreme Court Judgments API",
       "portal": "https://india-supreme-court-judgments-api.vercel.app",
       "oneLiner": "Free, keyless REST API for Indian Supreme Court judgment metadata (1950–2025+) with links to official judgment PDFs."
+    },
+    {
+      "name": "India TDS and TCS Rates API",
+      "portal": "https://india-tds-rates-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for TDS and TCS rates and thresholds under the Income-tax Act 2025, as amended by the Finance Act 2026"
     },
     {
       "name": "Indian Address Parser API",
