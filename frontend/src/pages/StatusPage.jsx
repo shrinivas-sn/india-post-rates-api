@@ -6,7 +6,7 @@ export default function StatusPage() {
   const { meta, notifications } = snapshot;
   return (
     <div className="wrap section">
-      <div className="measure">
+      <div>
         <h1>Sources and coverage</h1>
         <p>
           Data checked on <strong>{meta.checked_on}</strong>. {meta.counts.services} services from{' '}
@@ -16,7 +16,7 @@ export default function StatusPage() {
         </p>
       </div>
 
-      <div className="table-scroll" role="region" aria-label="Gazette notifications" tabIndex={0}>
+      <div className="table-scroll table-scroll--wide" role="region" aria-label="Gazette notifications" tabIndex={0}>
         <table className="data-table">
           <thead>
             <tr>
@@ -31,8 +31,8 @@ export default function StatusPage() {
             {notifications.map((n) => (
               <tr key={n.id}>
                 <th scope="row">{n.number}</th>
-                <td>{n.date}</td>
-                <td>{n.in_force}</td>
+                <td className="nowrap">{n.date}</td>
+                <td className="nowrap">{n.in_force}</td>
                 <td>{n.tables.join(', ')}</td>
                 <td>{n.copy_type === 'official' ? 'Official PDF' : 'Third-party copies'}</td>
               </tr>
@@ -41,7 +41,7 @@ export default function StatusPage() {
         </table>
       </div>
 
-      <section className="measure">
+      <section>
         <h2>Not provided</h2>
         <ul className="plain">
           {identity.project.notProvided.map((item) => (

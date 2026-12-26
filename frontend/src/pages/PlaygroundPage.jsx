@@ -55,12 +55,12 @@ export default function PlaygroundPage({ origin }) {
 
   return (
     <div className="wrap section">
-      <div className="measure">
+      <div>
         <h1>Postage calculator</h1>
         <p>Each answer comes from the live API. The request and the JSON are shown below the form.</p>
       </div>
 
-      <form className="form-grid" onSubmit={onSubmit}>
+      <form className="form-row" onSubmit={onSubmit}>
         <CustomSelect id="pg-service" label="Service" value={serviceId} onChange={setServiceId} options={SERVICE_OPTIONS} />
         <label className="field" htmlFor="pg-weight">
           <span>Weight in grams</span>

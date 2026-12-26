@@ -4,7 +4,7 @@ import { API_ENDPOINTS, ERROR_CODES } from '../content/apiReference';
 export default function DocsPage({ origin }) {
   return (
     <div className="wrap section">
-      <div className="measure">
+      <div>
         <h1>API documentation</h1>
         <p>
           Base URL: <code>{origin}</code>. All endpoints accept <code>GET</code> without authentication, allow cross-origin
@@ -18,9 +18,9 @@ export default function DocsPage({ origin }) {
       </div>
 
       {API_ENDPOINTS.map((ep) => (
-        <section key={ep.id} id={ep.id} className="endpoint-card measure">
+        <section key={ep.id} id={ep.id} className="block">
           <h2>
-            <span className="verb">{ep.method}</span> <code>{ep.path}</code>
+            <code>{ep.method} {ep.path}</code>
           </h2>
           <p>{ep.summary}</p>
           <p>
@@ -30,7 +30,7 @@ export default function DocsPage({ origin }) {
         </section>
       ))}
 
-      <section className="endpoint-card measure">
+      <section className="block">
         <h2>Error codes</h2>
         <div className="table-scroll" role="region" aria-label="Error codes" tabIndex={0}>
           <table className="data-table">
@@ -44,7 +44,7 @@ export default function DocsPage({ origin }) {
             <tbody>
               {ERROR_CODES.map(([status, code, meaning]) => (
                 <tr key={code}>
-                  <td className="num">{status}</td>
+                  <td>{status}</td>
                   <td><code>{code}</code></td>
                   <td>{meaning}</td>
                 </tr>

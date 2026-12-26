@@ -33,19 +33,18 @@ export function TariffTable({ table }) {
 export default function HomePage({ origin }) {
   return (
     <>
-      <section className="hero">
-        <div className="wrap measure">
-          <p className="eyebrow">Free REST API, no key</p>
+      <section className="section">
+        <div className="wrap">
           <h1>India Post and Speed Post charges, from the Gazette</h1>
-          <p className="lede">
+          <p>
             Send a service, a weight and a distance class or two PIN codes. Get the price in rupees before GST, with the
-            notification it comes from.
+            notification it comes from. The REST API is free and needs no key.
           </p>
           <CodeSnippet
             label="Speed Post parcel, 750 g, to another state"
             text={`curl "${origin}/v1/calculate?service=speed-post-parcel-retail&weight_g=750&distance=other_states"`}
           />
-          <p className="cta-row">
+          <p className="action-row">
             <Link to="/playground" className="button">Calculate postage</Link>
             <Link to="/docs">Read the API docs</Link>
           </p>
@@ -55,7 +54,7 @@ export default function HomePage({ origin }) {
       <section className="section">
         <div className="wrap">
           <h2>Retail parcel tariffs in rupees</h2>
-          <p className="measure muted">
+          <p className="muted">
             GST is extra. In force from 1 August 2026. All services, including documents and contractual rates, are in{' '}
             <Link to="/docs">the API</Link>.
           </p>
@@ -66,7 +65,7 @@ export default function HomePage({ origin }) {
       </section>
 
       <section className="section">
-        <div className="wrap measure">
+        <div className="wrap">
           <h2>What it does not decide</h2>
           <p>
             A Department of Posts clarification of 5 August 2026 is reported to list the zones and six metro cities;

@@ -24,63 +24,25 @@ const html = `<!doctype html>
         margin: 0;
         width: 1200px;
         height: 630px;
-        background: #f4efe4;
-        color: #221c17;
-        font-family: Georgia, serif, system-ui, -apple-system, sans-serif;
+        background: #c8102e;
+        color: #fff;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        padding: 58px 66px;
+        padding: 64px;
         box-sizing: border-box;
-        border-top: 24px solid #9b1b1e;
       }
-      .tag {
-        display: inline-block;
-        padding: 8px 16px;
-        border-radius: 4px;
-        background: #9b1b1e;
-        color: #fff;
-        font-family: ui-monospace, monospace;
-        font-size: 21px;
-        font-weight: 700;
-        letter-spacing: 0.04em;
-      }
-      h1 {
-        font-size: 62px;
-        line-height: 1.08;
-        margin: 26px 0 18px;
-      }
-      p {
-        font-size: 28px;
-        color: #4d443b;
-        margin: 0;
-        max-width: 960px;
-        line-height: 1.35;
-      }
-      .stats {
-        display: flex;
-        gap: 44px;
-        margin-top: 28px;
-        font-family: ui-monospace, monospace;
-      }
-      .stat strong { display: block; font-size: 36px; color: #5ed4e3; }
-      .stat span { font-size: 18px; color: #9eb4c4; }
-      .footer {
-        display: flex;
-        justify-content: space-between;
-        font-family: ui-monospace, monospace;
-        font-size: 21px;
-        color: #4d443b;
-        border-top: 2px solid #9b1b1e;
-        padding-top: 22px;
-      }
+      h1 { font-size: 64px; font-weight: 600; line-height: 1.1; margin: 0 0 24px; }
+      p { font-size: 32px; line-height: 1.4; margin: 0 0 16px; max-width: 980px; }
+      .footer { display: flex; justify-content: space-between; font-size: 24px; }
     </style>
   </head>
   <body>
     <div>
-      <span class="tag">FREE REST API · NO KEY</span>
       <h1>India Post Rates API</h1>
       <p>India Post and Speed Post parcel and document charges, read from Gazette notifications.</p>
+      <p>Free REST API, no key needed.</p>
     </div>
     <div class="footer">
       <span>GET /v1/calculate · /v1/rates · /v1/services</span>

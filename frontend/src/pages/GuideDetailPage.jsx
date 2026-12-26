@@ -9,20 +9,20 @@ export default function GuideDetailPage({ origin }) {
   if (!guide) return <NotFoundPage />;
 
   return (
-    <article className="wrap section measure">
-      <p style={{ fontSize: '0.9rem' }}>
+    <article className="wrap section">
+      <p className="small">
         <Link to="/guides">&larr; All guides</Link>
       </p>
       <h1>{guide.title}</h1>
-      <p className="muted" style={{ fontSize: '0.9rem' }}>Last updated: {guide.modified}</p>
-      <p className="lede">{guide.summary}</p>
+      <p className="muted small">Last updated: {guide.modified}</p>
+      <p>{guide.summary}</p>
       {guide.sections.map((s) => (
-        <section key={s.heading} style={{ marginTop: '1.35rem' }}>
+        <section key={s.heading} className="block">
           <h2>{s.heading}</h2>
           <p>{s.body}</p>
         </section>
       ))}
-      <section style={{ marginTop: '1.35rem' }}>
+      <section className="block">
         <h2>Try this query</h2>
         <CodeSnippet label="curl" text={`curl "${origin}${guide.sample}"`} />
       </section>

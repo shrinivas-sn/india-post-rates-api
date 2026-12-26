@@ -14,7 +14,6 @@ export default function Header() {
     <header className="site-header">
       <div className="wrap site-header__row">
         <NavLink to="/" className="brand">
-          <span className="brand-dot" aria-hidden="true" />
           India Post Rates API
         </NavLink>
         <nav aria-label="Primary">
