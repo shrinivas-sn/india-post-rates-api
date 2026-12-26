@@ -5,18 +5,16 @@ const path = require('node:path');
 const express = require('express');
 const cors = require('cors');
 const { rateLimit } = require('express-rate-limit');
-const { ApiError, SOURCE_NAME, createPortsService } = require('./ports-service');
+const { ApiError, createRatesService } = require('./service');
 
 const NAME = 'India Post Rates API';
 const ENDPOINTS = [
   'GET /health',
-  'GET /v1/ports[?coast=east|west]',
-  'GET /v1/traffic[?port=&from=&to=]',
-  'GET /v1/traffic/latest',
-  'GET /v1/ranking[?year=2024-25]',
-  'GET /v1/turnaround[?port=&from=&to=]',
-  'GET /v1/pre-berthing[?port=&from=&to=]',
-  'GET /v1/employment[?port=&year=]',
+  'GET /v1/services[?category=parcel|document&customer=retail|contractual]',
+  'GET /v1/rates[?service=&category=&customer=]',
+  'GET /v1/calculate?service=&weight_g=&distance=',
+  'GET /v1/calculate?service=&weight_g=&from_pin=&to_pin=',
+  'GET /v1/notifications',
   'GET /v1/meta',
 ];
 
@@ -25,7 +23,7 @@ const PAGES = ['/', '/docs', '/playground', '/guides', '/status', '/about'];
 
 function createApp(options = {}) {
   const app = express();
-  const service = options.service ?? createPortsService(options);
+  const service = options.service ?? createRatesService(options);
   const { meta } = service;
 
   app.set('trust proxy', options.trustProxy ?? 1);
@@ -42,6 +40,7 @@ function createApp(options = {}) {
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('X-Frame-Options', 'DENY');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    if (req.path === '/health' || req.path.startsWith('/v1')) res.setHeader('Cache-Control', 'no-store');
     next();
   });
 
@@ -70,7 +69,7 @@ function createApp(options = {}) {
       meta: {
         ...extraMeta,
         attribution: meta.attribution,
-        source: SOURCE_NAME,
+        source: meta.source_name,
         source_url: meta.source_url,
         license: meta.license,
         latest_fetched_at: meta.latest_fetched_at,
@@ -79,14 +78,11 @@ function createApp(options = {}) {
   };
 
   const handleInfo = (req, res) => {
-    if (req.path === '/health') {
-      res.setHeader('Cache-Control', 'no-store');
-    }
     sendOk(res, {
       name: NAME,
-      description: "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official MoPSW tables.",
+      description: 'Free, keyless REST API for India Post and Speed Post parcel and document rates, read from Gazette notifications.',
       counts: meta.counts,
-      coverage: meta.availability,
+      checked_on: meta.checked_on,
       endpoints: ENDPOINTS,
       rate_limit: '100 requests per 15 minutes per IP address on each server instance',
       status: 'operational',
@@ -114,29 +110,29 @@ function createApp(options = {}) {
 
   const v1 = express.Router();
   v1.use(limiter);
-  const cached = (res) => res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+  const sendCached = (res, data, extraMeta) => {
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400');
+    sendOk(res, data, extraMeta);
+  };
 
-  const routeMap = [
-    ['/ports', (q) => service.listPorts(q)],
-    ['/traffic/latest', () => service.getLatestTraffic()],
-    ['/traffic', (q) => service.getTraffic(q)],
-    ['/ranking', (q) => service.getRanking(q)],
-    ['/turnaround', (q) => service.getTurnaround(q)],
-    ['/pre-berthing', (q) => service.getPreBerthing(q)],
-    ['/employment', (q) => service.getEmployment(q)],
+  const lists = [
+    ['/services', (q) => service.listServices(q)],
+    ['/rates', (q) => service.listRates(q)],
+    ['/notifications', () => service.listNotifications()],
   ];
-
-  for (const [route, fn] of routeMap) {
+  for (const [route, fn] of lists) {
     v1.get(route, (req, res) => {
-      const { rows, meta: filters } = fn(req.query);
-      cached(res);
-      sendOk(res, rows, { count: rows.length, ...filters });
+      const rows = fn(req.query);
+      sendCached(res, rows, { count: rows.length, gst: 'extra' });
     });
   }
 
+  v1.get('/calculate', (req, res) => {
+    sendCached(res, service.calculate(req.query), { count: 1 });
+  });
+
   v1.get('/meta', (req, res) => {
-    cached(res);
-    sendOk(res, meta, { count: 1 });
+    sendCached(res, meta, { count: 1 });
   });
 
   v1.use((req, res) => {
