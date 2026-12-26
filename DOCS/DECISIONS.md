@@ -8,3 +8,5 @@
 | 26/12/2026 | Portal look: paper, ink and pillar-box red, Georgia headings, tariff tables on the home page | Subject is post; differs from the reference's teal ledger with number cards |
 | 26/12/2026 | Manifest category `Transportation` | Closest public-apis category for postal charges |
 | 26/12/2026 | A part kilogram above 5 kg is charged as a full kilogram, and the answer says so | The table says only "every additional 1 kilogram" |
+| 26/12/2026 | NCR states, different-state pairs: Local added as a third possible price | A second-hand copy of the 05/08/2026 clarification is reported to treat NCR municipal areas as Local |
+| 26/12/2026 | Unknown query parameters answer 400 | A typo returned the whole table |

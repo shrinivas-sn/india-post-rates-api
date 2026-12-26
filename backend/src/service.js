@@ -166,6 +166,19 @@ function createRatesService(options = {}) {
     return { ids, notes };
   }
 
+  // Army Postal Service PIN codes start with 9; the state in the directory is only where the office sits.
+  function withArmyPost(service, from, to, result) {
+    if (!from.pin.startsWith('9') && !to.pin.startsWith('9')) return result;
+    const far = service.distances.some((d) => d.id === 'other_states') ? 'other_states' : 'rest_of_country';
+    return {
+      ids: result.ids.includes(far) ? result.ids : [...result.ids, far],
+      notes: [
+        ...result.notes,
+        'One PIN code belongs to the Army Postal Service, so the distance class is not settled. The same second-hand copy of the clarification says items addressed to APS offices may be classed as Other States.',
+      ],
+    };
+  }
+
   function calculate(query = {}) {
     const service = findService(query.service);
     const weightText = scalar(query.weight_g, 'weight_g');
@@ -224,7 +237,7 @@ function createRatesService(options = {}) {
       }
       const from = lookupPin(fromText, 'from_pin');
       const to = lookupPin(toText, 'to_pin');
-      const result = distancesFromPins(service, from, to);
+      const result = withArmyPost(service, from, to, distancesFromPins(service, from, to));
       ids = result.ids;
       notes.push(...result.notes);
       pins = { from, to };

@@ -48,6 +48,7 @@ export const API_ENDPOINTS = [
 
 export const ERROR_CODES = [
   ['400', 'MISSING_PARAM', 'A required parameter is absent or blank.'],
+  ['400', 'UNKNOWN_PARAM', 'A query parameter the route does not take; the response lists valid ones.'],
   ['400', 'INVALID_PARAM', 'Wrong format, a repeated parameter, or both distance and PIN codes.'],
   ['400', 'WEIGHT_OUT_OF_RANGE', 'The weight is above the maximum for that service.'],
   ['400', 'DISTANCE_REQUIRED', 'That service cannot be priced from PIN codes.'],

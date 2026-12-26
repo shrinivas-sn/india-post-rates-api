@@ -171,3 +171,31 @@ test('the unread notification S.O. 3891(E) is declared', async () => {
   assert.ok(!later.body.data.notes.some((n) => n.includes('3891')));
   assert.ok(require('../../api.json').not_provided.some((n) => n.includes('S.O. 3891(E)')));
 });
+
+test('unknown query parameters are refused on every /v1 route', async () => {
+  const cases = [
+    ['/v1/rates?categroy=parcel', ['service', 'category', 'customer']],
+    ['/v1/services?type=parcel', ['category', 'customer']],
+    ['/v1/calculate?service=speed-post-parcel-retail&weight=750&distance=local', ['service', 'weight_g', 'distance', 'from_pin', 'to_pin']],
+    ['/v1/notifications?x=1', []],
+    ['/v1/meta?x=1', []],
+  ];
+  for (const [path, valid] of cases) {
+    const res = await get(path);
+    assert.equal(res.status, 400, path);
+    assert.equal(res.body.error.code, 'UNKNOWN_PARAM', path);
+    assert.deepEqual(res.body.error.valid_params, valid, path);
+    assert.equal(res.headers.get('cache-control'), 'no-store', path);
+  }
+});
+
+test('Army Postal Service PIN codes leave the class unsettled', async () => {
+  for (const query of ['from_pin=560001&to_pin=900099', 'from_pin=900056&to_pin=226001']) {
+    const { body } = await calc(`service=speed-post-parcel-retail&weight_g=750&${query}`);
+    assert.equal(body.data.decided, false, query);
+    assert.ok(body.data.results.some((r) => r.distance === 'other_states'), query);
+    assert.ok(body.data.notes.some((n) => n.includes('Army Postal Service')), query);
+  }
+  const bulk = await calc('service=speed-post-48-document-contractual&weight_g=20&from_pin=226001&to_pin=900056');
+  assert.equal(bulk.body.data.decided, false);
+});

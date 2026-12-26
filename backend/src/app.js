@@ -115,13 +115,20 @@ function createApp(options = {}) {
     sendOk(res, data, extraMeta);
   };
 
+  // A mistyped parameter must not silently return everything.
+  const only = (...valid) => (req, res, next) => {
+    if (Object.keys(req.query).every((name) => valid.includes(name))) return next();
+    const list = valid.length ? `Valid parameters: ${valid.join(', ')}.` : 'This route takes no parameters.';
+    return next(new ApiError(400, 'UNKNOWN_PARAM', `Unknown query parameter. ${list}`, { valid_params: valid }));
+  };
+
   const lists = [
-    ['/services', (q) => service.listServices(q)],
-    ['/rates', (q) => service.listRates(q)],
-    ['/notifications', () => service.listNotifications()],
+    ['/services', ['category', 'customer'], (q) => service.listServices(q)],
+    ['/rates', ['service', 'category', 'customer'], (q) => service.listRates(q)],
+    ['/notifications', [], () => service.listNotifications()],
   ];
-  for (const [route, fn] of lists) {
-    v1.get(route, (req, res) => {
+  for (const [route, params, fn] of lists) {
+    v1.get(route, only(...params), (req, res) => {
       const rows = fn(req.query);
       const extra = {};
       if (route === '/rates') {
@@ -133,11 +140,11 @@ function createApp(options = {}) {
     });
   }
 
-  v1.get('/calculate', (req, res) => {
+  v1.get('/calculate', only('service', 'weight_g', 'distance', 'from_pin', 'to_pin'), (req, res) => {
     sendCached(res, service.calculate(req.query), { count: 1 });
   });
 
-  v1.get('/meta', (req, res) => {
+  v1.get('/meta', only(), (req, res) => {
     sendCached(res, meta, { count: 1 });
   });
 
