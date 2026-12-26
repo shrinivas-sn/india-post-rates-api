@@ -52,5 +52,5 @@ Code: MIT. Rates: The Gazette of India, Department of Posts notifications. PIN c
 ## Built by
 
 Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-post-rates-api.vercel.app/about).
-More free India data APIs by Shrinivas Nemagoudar: [33 more on the About page](https://india-post-rates-api.vercel.app/about#more-apis).
+More free India data APIs by Shrinivas Nemagoudar: [31 more on the About page](https://india-post-rates-api.vercel.app/about#more-apis).
 <!-- identity:end -->
