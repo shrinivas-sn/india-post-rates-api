@@ -123,7 +123,13 @@ function createApp(options = {}) {
   for (const [route, fn] of lists) {
     v1.get(route, (req, res) => {
       const rows = fn(req.query);
-      sendCached(res, rows, { count: rows.length, gst: 'extra' });
+      const extra = {};
+      if (route === '/rates') {
+        const notes = service.rateNotes(rows);
+        if (notes.length) extra.notes = notes;
+      }
+      if (route === '/notifications') extra.unread_notifications = meta.unread_notifications;
+      sendCached(res, rows, { count: rows.length, gst: 'extra', ...extra });
     });
   }
 

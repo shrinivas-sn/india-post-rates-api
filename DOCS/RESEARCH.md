@@ -85,3 +85,11 @@ Rates by PIN code pair and weight with no account, each answer naming its notifi
 ## Gates
 
 Dedupe: unavailable (free allowance used up); matched by hand against `IDEA-LOG.md`, no row on postage. Prescreen: not run, same reason.
+
+## S.O. 3891(E): not read (26/12/2026)
+
+S.O. 4053(E) says the Post Office Regulations, 2024 were "last amended vide notification number S.O.3891 (E), dated the 15th July 2026".
+
+- indiapost.gov.in refused the request for the notifications page (HTTP 406, "blocked due to suspicious behavior"). It was not worked around. egazette.gov.in answered, but no copy was obtained.
+- Secondary report only: https://teamleaseregtech.com/updates/article/57948/post-office-fourth-amendment-regulations-2026/ calls it the Post Office (Fourth Amendment) Regulations, 2026 (cancellation and refund of postage, international items, no rate table changed).
+- Its effect on the served rates was **not checked** against the official text. It predates S.O. 4053(E) and S.O. 4241(E); of the served tables only Table IV A (S.O. 4375(E)) is older than it.

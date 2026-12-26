@@ -5,6 +5,10 @@ const path = require('node:path');
 
 const DEFAULT_DATA_DIR = path.resolve(__dirname, '..', '..', 'data');
 const MAX_PARAM_LENGTH = 100;
+const UNREAD_NOTE =
+  'S.O. 3891(E) of 15 July 2026 amended the regulations after this table was notified. Its official text was not read, so its effect on this rate was not checked.';
+// Tables notified before 15 July 2026 that nothing later has replaced.
+const predatesUnread = (service) => service.notification === 'so-4375e-2025';
 const NCR_STATES = new Set(['DELHI', 'HARYANA', 'UTTAR PRADESH', 'RAJASTHAN']);
 
 class ApiError extends Error {
@@ -86,6 +90,11 @@ function createRatesService(options = {}) {
     const ids = new Set((service ? [service] : listServices(query)).map((s) => s.id));
     return data().rates.filter((r) => ids.has(r.service_id));
   }
+
+  const rateNotes = (rows) => {
+    const affected = data().services.filter((s) => predatesUnread(s) && rows.some((r) => r.service_id === s.id));
+    return affected.map((s) => `${s.id}: ${UNREAD_NOTE}`);
+  };
 
   function lookupPin(raw, name) {
     const pin = raw.replace(/\s+/g, '');
@@ -233,6 +242,7 @@ function createRatesService(options = {}) {
       );
     }
     if (service.customer === 'contractual') notes.push('Contractual rates apply only to customers with an agreement with India Post.');
+    if (predatesUnread(service)) notes.push(UNREAD_NOTE);
     notes.push('Goods and Services Tax is extra.');
 
     const decided = results.length === 1;
@@ -250,7 +260,7 @@ function createRatesService(options = {}) {
     };
   }
 
-  return { meta, listServices, listRates, calculate, listNotifications: () => data().notifications };
+  return { meta, listServices, listRates, rateNotes, calculate, listNotifications: () => data().notifications };
 }
 
 module.exports = { ApiError, createRatesService };

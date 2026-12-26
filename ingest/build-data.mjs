@@ -166,6 +166,19 @@ const notifications = [
   },
 ];
 
+// Cited by S.O. 4053(E) but not obtained from an official source.
+const unread = [
+  {
+    number: 'S.O. 3891(E)',
+    date: '2026-07-15',
+    cited_by: 'S.O. 4053(E), closing note',
+    cited_words: 'last amended vide notification number S.O.3891 (E), dated the 15th July 2026',
+    effect_checked: false,
+    secondary_report: 'TeamLease RegTech describes it as the Post Office (Fourth Amendment) Regulations, 2026, on cancellation and refund of postage and on international items, with no change to a rate table. The official text was not read.',
+    secondary_url: 'https://teamleaseregtech.com/updates/article/57948/post-office-fourth-amendment-regulations-2026/',
+  },
+];
+
 const pinStates = {};
 const pinDir = path.join(sourceDir, 'pincodes');
 const pinHash = createHash('sha256');
@@ -184,6 +197,7 @@ const meta = {
   license: 'Gazette text: free to reproduce under section 52(1)(q)(i) of the Copyright Act, 1957. PIN code directory: GODL-India.',
   latest_fetched_at: FETCHED_AT,
   checked_on: FETCHED_AT,
+  unread_notifications: unread,
   currency: 'INR',
   gst: 'Goods and Services Tax is charged extra, as applicable.',
   counts: {

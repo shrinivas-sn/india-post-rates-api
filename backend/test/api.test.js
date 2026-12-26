@@ -157,3 +157,17 @@ test('across states inside the NCR states, Local is a third possible price', asy
   assert.deepEqual(far.body.data.results.map((r) => r.distance), ['zone_metro', 'other_states']);
   assert.ok(far.body.data.notes.some((n) => n.includes('crosses a state border')));
 });
+
+test('the unread notification S.O. 3891(E) is declared', async () => {
+  const notifications = (await get('/v1/notifications')).body.meta.unread_notifications;
+  assert.equal(notifications[0].number, 'S.O. 3891(E)');
+  assert.match(notifications[0].cited_words, /last amended vide notification number S\.O\.3891 \(E\)/);
+  assert.equal((await get('/v1/meta')).body.data.unread_notifications[0].number, 'S.O. 3891(E)');
+  const affected = await calc('service=speed-post-document-retail&weight_g=20&distance=local');
+  assert.ok(affected.body.data.notes.some((n) => n.includes('S.O. 3891(E)')));
+  const rates = await get('/v1/rates?service=speed-post-document-retail');
+  assert.ok(rates.body.meta.notes.some((n) => n.includes('S.O. 3891(E)')));
+  const later = await calc('service=speed-post-parcel-retail&weight_g=20&distance=local');
+  assert.ok(!later.body.data.notes.some((n) => n.includes('3891')));
+  assert.ok(require('../../api.json').not_provided.some((n) => n.includes('S.O. 3891(E)')));
+});

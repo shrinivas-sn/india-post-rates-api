@@ -29,6 +29,7 @@ Prices are in rupees, before GST. 100 requests per 15 minutes per IP address on 
 - Fees for registration, one-time password delivery, insurance, cash on delivery and other add-ons, and bulk discounts
 - International, letter and other mail services
 - Delivery time estimates, booking and tracking
+- The effect of S.O. 3891(E) of 15/07/2026, which S.O. 4053(E) cites as the last amendment before it: its official text was not read
 - Changes made by any notification other than S.O. 4241(E), S.O. 4053(E) and S.O. 4375(E)
 
 The data was checked on 26/12/2026. S.O. 4375(E) (Speed Post documents) was read from third-party hosted copies.
