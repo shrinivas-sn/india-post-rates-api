@@ -145,3 +145,15 @@ test('rate limit is 100 requests', async () => {
   assert.equal(last.status, 429);
   limited.close();
 });
+
+test('across states inside the NCR states, Local is a third possible price', async () => {
+  for (const to of ['121001', '201301']) {
+    const { body } = await calc(`service=speed-post-parcel-retail&weight_g=750&from_pin=110001&to_pin=${to}`);
+    assert.equal(body.data.decided, false);
+    assert.deepEqual(body.data.results.map((r) => [r.distance, r.price_inr]), [['zone_metro', 137], ['other_states', 143], ['local', 48]]);
+    assert.ok(body.data.notes.some((n) => n.includes('National Capital Region')));
+  }
+  const far = await calc('service=speed-post-parcel-retail&weight_g=750&from_pin=560001&to_pin=110001');
+  assert.deepEqual(far.body.data.results.map((r) => r.distance), ['zone_metro', 'other_states']);
+  assert.ok(far.body.data.notes.some((n) => n.includes('crosses a state border')));
+});

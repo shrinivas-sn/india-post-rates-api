@@ -5,6 +5,7 @@ const path = require('node:path');
 
 const DEFAULT_DATA_DIR = path.resolve(__dirname, '..', '..', 'data');
 const MAX_PARAM_LENGTH = 100;
+const NCR_STATES = new Set(['DELHI', 'HARYANA', 'UTTAR PRADESH', 'RAJASTHAN']);
 
 class ApiError extends Error {
   constructor(status, code, message, extra = {}) {
@@ -140,12 +141,20 @@ function createRatesService(options = {}) {
       };
     }
     const ids = has('zone_metro') ? ['zone_metro', 'other_states'] : ['between_metro_cities', 'rest_of_country'];
-    return {
-      ids,
-      notes: [
-        `The PIN codes are in different states. No official list of zones or metro cities was found, so both possible prices are given and neither is chosen.`,
-      ],
-    };
+    const notes = [
+      'The PIN codes are in different states. No official list of zones or metro cities was found, so both possible prices are given and neither is chosen.',
+    ];
+    if (has('local')) {
+      if (NCR_STATES.has(from.state) && NCR_STATES.has(to.state)) {
+        ids.push('local');
+        notes.push(
+          'Local is also possible: a department clarification of 5 August 2026, read second-hand, is reported to treat the municipal areas of the National Capital Region (Delhi, Faridabad, Ghaziabad, Gurgaon and Gautam Buddh Nagar) as Local. The PIN code state does not show whether both addresses are in those areas.',
+        );
+      } else {
+        notes.push('Local might also apply if both addresses are in one metro area that crosses a state border.');
+      }
+    }
+    return { ids, notes };
   }
 
   function calculate(query = {}) {
