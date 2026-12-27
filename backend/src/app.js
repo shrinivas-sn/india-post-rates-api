@@ -52,7 +52,7 @@ function createApp(options = {}) {
           standardHeaders: false,
           legacyHeaders: false,
           handler: (req, res) =>
-            res.status(429).json({
+            res.set('Retry-After', String(Math.ceil((req.rateLimit.resetTime - Date.now()) / 1000))).status(429).json({
               success: false,
               error: {
                 code: 'RATE_LIMITED',
@@ -111,7 +111,7 @@ function createApp(options = {}) {
   const v1 = express.Router();
   v1.use(limiter);
   const sendCached = (res, data, extraMeta) => {
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, data, extraMeta);
   };
 

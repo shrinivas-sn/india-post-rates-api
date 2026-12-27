@@ -126,7 +126,7 @@ test('bad input', async () => {
 
 test('caching, CORS and unknown routes', async () => {
   const good = await get('/v1/services');
-  assert.equal(good.headers.get('cache-control'), 'public, max-age=0, s-maxage=86400');
+  assert.equal(good.headers.get('cache-control'), 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
   assert.equal(good.headers.get('access-control-allow-origin'), '*');
   assert.equal((await get('/health')).headers.get('cache-control'), 'no-store');
   const missing = await get('/v1/nothing');
